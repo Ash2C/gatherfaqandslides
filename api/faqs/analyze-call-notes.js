@@ -25,8 +25,15 @@ async function getFileContent(drive, fileId, mimeType) {
       mimeType: 'text/plain'
     });
     return res.data;
+  } else if (mimeType === 'application/vnd.openxmlformats-officedocument.wordprocessingml.document') {
+    // Export Word doc (.docx) as plain text via Google Drive conversion
+    const res = await drive.files.export({
+      fileId,
+      mimeType: 'text/plain'
+    });
+    return res.data;
   } else {
-    // Download regular file (txt, etc.)
+    // Download regular file (txt, md, etc.)
     const res = await drive.files.get({
       fileId,
       alt: 'media'
@@ -113,39 +120,42 @@ export default async function handler(req, res) {
         }
 
         // Analyze with Claude
-        const prompt = `You are analyzing investor call notes to identify FAQ gaps for Gather, an AI-native wireless company.
+        const prompt = `You are extracting FAQ questions from a document for Gather, an AI-native wireless company.
 
-Here are the existing FAQs:
+Here are the existing FAQs (to avoid duplicates):
 <existing_faqs>
 - ${existingFAQsList}
 </existing_faqs>
 
-Here are the investor call notes to analyze:
-<call_notes>
+Here is the document to analyze:
+<document>
 ${callNotes}
-</call_notes>
+</document>
 
-Based on the call notes, identify questions or topics that investors asked about or showed concern with that are NOT already covered by existing FAQs. Focus on:
-1. Questions the investor explicitly asked
-2. Areas where messaging was unclear or could be improved
-3. Topics that need better talking points
-4. Gaps in our current FAQ coverage
+Your task is to extract ALL questions from this document that should become FAQs.
 
-For each new FAQ needed, provide:
-- A clear question (as an investor would ask it)
-- The topic/category
-- Why this FAQ is needed (brief explanation)
+IMPORTANT RULES:
+1. If the document contains DIRECT QUESTIONS (lines ending with "?" or clearly phrased as questions), extract EACH ONE as a separate FAQ
+2. If the document contains call notes or meeting notes, identify questions that investors asked or topics of concern
+3. Do NOT skip questions just because they seem similar - include all distinct questions
+4. Do NOT merge multiple questions into one - keep them separate
+5. Only skip questions that are EXACTLY the same as existing FAQs
+
+For each question found, provide:
+- The exact question text (preserve the original wording, ensure it ends with ?)
+- A topic/category
+- Brief reason (e.g., "Direct question from document" or "Investor concern")
 
 Return your response as a JSON array with this structure:
 [
   {
-    "question": "The investor question",
+    "question": "The exact question text?",
     "topic": "Topic category",
     "reason": "Why this FAQ is needed"
   }
 ]
 
-Only include FAQs that are NOT already covered by existing questions. If no new FAQs are needed, return an empty array [].
+If no new questions are found, return an empty array [].
 
 Return ONLY the JSON array, no other text.`;
 
