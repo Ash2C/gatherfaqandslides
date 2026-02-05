@@ -2,7 +2,7 @@ import React, { useState } from 'react'
 import StatusBadge from './StatusBadge'
 import NotesEditor from './NotesEditor'
 
-function FaqCard({ faq, onUpdate, onDelete, onGenerateSuggestion }) {
+function FaqCard({ faq, onUpdate, onDelete, onGenerateSuggestion, isSelected, onToggleSelect }) {
   const [localDecision, setLocalDecision] = useState(faq.userDecision || '')
   const [localNotes, setLocalNotes] = useState(faq.userNotes || '')
   const [localModifiedAnswer, setLocalModifiedAnswer] = useState(faq.modifiedAnswer || '')
@@ -63,11 +63,17 @@ function FaqCard({ faq, onUpdate, onDelete, onGenerateSuggestion }) {
   ]
 
   return (
-    <div className="bg-white rounded-lg shadow-sm border">
+    <div className={`bg-white rounded-lg shadow-sm border ${isSelected ? 'ring-2 ring-blue-500' : ''}`}>
       <div className="p-4">
         {/* Header */}
         <div className="flex items-center justify-between mb-3">
           <div className="flex items-center gap-2 flex-wrap">
+            <input
+              type="checkbox"
+              checked={isSelected}
+              onChange={() => onToggleSelect(faq.id)}
+              className="w-4 h-4 rounded border-gray-300 text-blue-600 focus:ring-blue-500"
+            />
             <span className="text-xs font-semibold text-gray-500">
               #{faq.id}
             </span>

@@ -11,6 +11,8 @@ function FaqReview() {
   const [newFaq, setNewFaq] = useState({ topic: '', question: '', answerPoints: '' })
   const [generatingAll, setGeneratingAll] = useState(false)
   const [scanningNotes, setScanningNotes] = useState(false)
+  const [selectedFaqs, setSelectedFaqs] = useState(new Set())
+  const [deletingBatch, setDeletingBatch] = useState(false)
 
   useEffect(() => {
     fetchFaqs()
@@ -185,6 +187,59 @@ function FaqReview() {
     }
   }
 
+  const handleToggleSelect = (id) => {
+    setSelectedFaqs(prev => {
+      const newSet = new Set(prev)
+      if (newSet.has(id)) {
+        newSet.delete(id)
+      } else {
+        newSet.add(id)
+      }
+      return newSet
+    })
+  }
+
+  const handleSelectAll = () => {
+    if (selectedFaqs.size === faqs.length) {
+      setSelectedFaqs(new Set())
+    } else {
+      setSelectedFaqs(new Set(faqs.map(f => f.id)))
+    }
+  }
+
+  const handleBatchDelete = async () => {
+    if (selectedFaqs.size === 0) return
+
+    if (!confirm(`Are you sure you want to delete ${selectedFaqs.size} FAQ(s)? This cannot be undone.`)) {
+      return
+    }
+
+    setDeletingBatch(true)
+    try {
+      const res = await fetch('/api/faqs/batch-delete', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ ids: Array.from(selectedFaqs) })
+      })
+      if (!res.ok) {
+        const errData = await res.json()
+        throw new Error(errData.error || 'Failed to delete FAQs')
+      }
+
+      const data = await res.json()
+      alert(data.message)
+
+      // Clear selection and refresh
+      setSelectedFaqs(new Set())
+      fetchFaqs()
+      fetchStats()
+    } catch (err) {
+      alert('Failed to delete FAQs: ' + err.message)
+    } finally {
+      setDeletingBatch(false)
+    }
+  }
+
   const filterOptions = [
     { value: 'all', label: 'All FAQs' },
     { value: 'pending', label: 'Pending' },
@@ -345,6 +400,37 @@ function FaqReview() {
         </div>
       )}
 
+      {/* Selection Bar */}
+      {faqs.length > 0 && (
+        <div className="flex items-center gap-4 mb-4 p-3 bg-gray-50 rounded-lg">
+          <label className="flex items-center gap-2 cursor-pointer">
+            <input
+              type="checkbox"
+              checked={selectedFaqs.size === faqs.length && faqs.length > 0}
+              onChange={handleSelectAll}
+              className="w-4 h-4 rounded border-gray-300 text-blue-600 focus:ring-blue-500"
+            />
+            <span className="text-sm text-gray-700">
+              {selectedFaqs.size === faqs.length ? 'Deselect All' : 'Select All'}
+            </span>
+          </label>
+          {selectedFaqs.size > 0 && (
+            <>
+              <span className="text-sm text-gray-500">
+                {selectedFaqs.size} selected
+              </span>
+              <button
+                onClick={handleBatchDelete}
+                disabled={deletingBatch}
+                className="px-3 py-1.5 bg-red-600 text-white rounded text-sm font-medium hover:bg-red-700 disabled:bg-red-300"
+              >
+                {deletingBatch ? 'Deleting...' : `Delete Selected (${selectedFaqs.size})`}
+              </button>
+            </>
+          )}
+        </div>
+      )}
+
       {/* FAQs List */}
       {faqs.length === 0 ? (
         <div className="text-center py-12 text-gray-500">
@@ -359,6 +445,8 @@ function FaqReview() {
               onUpdate={handleUpdate}
               onDelete={handleDelete}
               onGenerateSuggestion={handleGenerateSuggestion}
+              isSelected={selectedFaqs.has(faq.id)}
+              onToggleSelect={handleToggleSelect}
             />
           ))}
         </div>
