@@ -1,0 +1,1960 @@
+{
+  "metadata": {
+    "sourceFile": "INTERNAL Copy - Old Nov2026 Gather Deck Slides.pdf",
+    "extractedAt": "2026-02-04T18:55:52.675Z",
+    "totalSlides": 195
+  },
+  "slides": [
+    {
+      "id": 1,
+      "pageNumber": 1,
+      "thumbnail": "/slides/slide-001.png",
+      "extractedText": "1\nFeb 2026 - Slides to \naccompany Company Vision\n\n  INCOMING Connectivity Orchestration Layer\n\nIF YOU’RE A KID (OR PARENT)\nCustomer\nBenefit\nConnectivity\nIssues\nConnectivity\nIssues\nCustomer\nProblem\nSynch data \nacross devices\nSynchronized family \ndevices for location and \nactivity monitoring\n\nAI or Verified \nHuman Source\nFilter incoming \ncommunications for \nsigns of predatory or \nharmful behavior",
+      "status": "reviewed",
+      "recommendation": null,
+      "userDecision": "keep",
+      "userNotes": "Test note for slide 1",
+      "updatedAt": "2026-02-04T18:59:01.828Z"
+    },
+    {
+      "id": 2,
+      "pageNumber": 2,
+      "thumbnail": "/slides/slide-002.png",
+      "extractedText": "onnectivity for \nparent calls (even in \ncrowded venues)\n\nSPAM/Phishing\nBlock harmful content \nand inappropriate \ncommunications\nPrivacy \nrequirements\nProtect child's location \nand activity data from \nunauthorized access\n\n\nM2M \nCommunication\nLess needed by this \npersona type\nPermissions \nChecks\nAutomatically restrict \nunsafe apps when child \nleaves safe zone",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 3,
+      "pageNumber": 3,
+      "thumbnail": "/slides/slide-003.png",
+      "extractedText": "s and \nsafe zone settings\n\nBattery Usage \nPriority\nLimit agent \naccess\nEnsure AI and apps \ndon't access \nage-inappropriate \ncontent\n\nLess needed by this \npersona type\n\nINCOMINGOUTGOING\n OUTGOING Connectivity Orchestration Layer\n\nWhat your telco should be doing...\n\n  INCOMING Connectivity Orchestration Layer",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 4,
+      "pageNumber": 4,
+      "thumbnail": "/slides/slide-004.png",
+      "extractedText": "ces\nLess needed by this \npersona type\n\nAI or Verified \nHuman Source\nVerify sources of \ntrading signals and \nfinancial data\n\nLatency \nrequirements\nUltra-low latency for \ntrading activity to \nrespond to market \nopportunities\n\nSPAM/Phishing\nSIM-swap attacks and \nphishing attempts are \ncritical threats\n\nPrivacy \nrequirements\nSecure, private routing \nfor financial information \nand transactions",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 5,
+      "pageNumber": 5,
+      "thumbnail": "/slides/slide-005.png",
+      "extractedText": "trading API \ncommunications\n\nPermissions \nChecks\nBlock 3rd party apps \ntrying to access \ninappropriate services\nData Access \nRights\nStrict access control \nfor wallet and exchange \ncredentials\n\nBattery Usage \nPriority\nLimit agent \naccess\nProtect against AI agent \nsecurity loopholes\nLess needed by this \npersona type\n\nINCOMINGOUTGOING\n OUTOGING Connectivity Orchestration Layer\n\nWhat your telco should be doing...",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 6,
+      "pageNumber": 6,
+      "thumbnail": "/slides/slide-006.png",
+      "extractedText": "tivity Orchestration Layer\n\nIF YOU’RE A SPORTS FAN\nCustomer\nBenefit\nConnectivity\nIssues\nConnectivity\nIssues\nCustomer\nProblem\nSynch data \nacross devices\nLess needed by this \npersona type\n\nAI or Verified \nHuman Source\nVerify source of sports \nstatistics and data \n\n\n\nLatency \nrequirements\nUltra-low latency for \ntrading activity to \nrespond to market \nopportunities",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 7,
+      "pageNumber": 7,
+      "thumbnail": "/slides/slide-007.png",
+      "extractedText": "ication\n\nPrivacy \nrequirements\nSecure, private routing \nfor financial information \nand transactions\n\nM2M \nCommunication\nLess needed by this \npersona type\n\nPermissions \nChecks\nBlock 3rd party apps \ntrying to access \ninappropriate services\nData Access \nRights\nManage incoming \naccess rights based on \ntrust & safety level",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 8,
+      "pageNumber": 8,
+      "thumbnail": "/slides/slide-008.png",
+      "extractedText": "r \nsports content during \nevents\n\n\nINCOMINGOUTGOING\n OUTOGING Connectivity Orchestration Layer\n\nWhat your telco should be doing...\n\n  INCOMING Connectivity Orchestration Layer\n\nIF YOU’RE AN INDEPENDENT SENIOR\nCustomer\nBenefit\nConnectivity\nIssues\nConnectivity\nIssues\nCustomer\nProblem\nSynch data \nacross devices\nSynchronized health \nwearable and IoT home \nmonitoring\nAI or Verified \nHuman Source\nReceiving increasing \nvolume of AI-driv",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 9,
+      "pageNumber": 9,
+      "thumbnail": "/slides/slide-009.png",
+      "extractedText": "en \ndata\n\nLatency \nrequirements\nPriority connectivity for \nemergency calls and \nhealth data to \nresponders\n\nSPAM/Phishing\nDaily scam and fraud \ncalls are the biggest \nsource of anxiety\n\nPermissions \nChecks\nBlock 3rd party apps \ntrying to access \ninappropriate services\n\nData Access \nRights\nManage incoming \naccess rights based on \ntrust & safety level",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 10,
+      "pageNumber": 10,
+      "thumbnail": "/slides/slide-010.png",
+      "extractedText": "t access \nnon-pet personal \ninformation\nLess needed by this \npersona type\n\nINCOMINGOUTGOING\n OUTGOING Connectivity Orchestration Layer\n\nWhat your telco should be doing...\nPrivacy \nrequirements\nLess needed by this \npersona type\n\nM2M \nCommunication\nManage M2M \ncommunication with \nhome service robots",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 11,
+      "pageNumber": 11,
+      "thumbnail": "/slides/slide-011.png",
+      "extractedText": "es\n\nCircles investors\nAlex Cheng\nCTO\n\nTEAM\nJasmin Young\nAI Ops & \nObservability\nDelbert Ty\nHead of Growth \nPlatform\nTBA\nUS Telco \nProduct Lead\nGuang Yang\nAI Systems\nLead\nWaqas Rasul\nTelco Platform \nLead\nVirender Verma\nCustomer Experience \nProduct Lead\nWade Oosterman\nEx- Vice Chairman, \nBell Canada\nClaire Cui\nFellow, \nGoogle Deepmind\nGlenn Lurie\nEx-CEO, \nAT&T Mobility\nCTO, Baidu Search; Scaled $15bn ad revenue \nCTO, VIP Kid; Asia’",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 12,
+      "pageNumber": 12,
+      "thumbnail": "/slides/slide-012.png",
+      "extractedText": "s largest edtech\n\nAdvisors (Gather)\n\n-5\nLow \nLTV / CAC\nLow \nROIC\n12\n15\nTelcosAirlinesHealth \nInsurance\n~2x\n6-8%\n29\n43\n48\nStreaming \nMedia\n48\nLow customer satisfaction\n(NPS)\n\nINDUSTRY CHALLENGE\n$2 trillion telco industry \nis commoditized & inefficient\n\n8",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 13,
+      "pageNumber": 13,
+      "thumbnail": "/slides/slide-013.png",
+      "extractedText": "DITIONAL TELCOGATHER\nNetwork Layer\nDiverse Portfolio of \nPersonalized Telco \nServices\nAll telco customers \nunder one generic \ntelco service\n800+ Antiquated Software Systems\n50-100,000 employees\nSingle AI Telco Operating System\nAI agents replace human teams\nNetwork Layer\nGather replaces entire telco companies with a single OS",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 14,
+      "pageNumber": 14,
+      "thumbnail": "/slides/slide-014.png",
+      "extractedText": "Brain\nTelco & Non-Telco Products\nAgentic AI Infrastructure\nPersona Agent\nValue Prop Agent\nSurvey Agent\nMarketing Brief Agent\nBrand Analyzer Agent\nCreative Agent\nCampaign Perf Agent\nExperiment Agent\nCustomer Engage Agent\nBusiness KB Agent\nBusiness Policy Agent\nIncident Mgmt Agent\nRemediation Agent\nPrevention Agent\nDeep Research Agent\nCommunications Agent\nCustomer Insight Agent\nFinops Insight Agent\nGrowth Insight Agent\nReporting Ag",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 15,
+      "pageNumber": 15,
+      "thumbnail": "/slides/slide-015.png",
+      "extractedText": "ent\nSeismology Agent\nUnit Economics Engine\nRoot Cause Analyzer Agent\nAntenna Agent\nAgentic OrchestrationAgentic Observability & Evaluation\nBusiness Context ManagementBusiness Reasoning & Self-Learning\nFoundation LLMs\nMachine Learning Models & Ops\nCloud & Data Infrastructure\nNetwork SlicingSecuritySIM SwapTravelSafety\nPrivacy\nVet CareCryptoChatGPTEco-FarmIdentity\nOthers\nGather\nConnectivity OS\nTraditional Telco Networks (ex. Owned",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 16,
+      "pageNumber": 16,
+      "thumbnail": "/slides/slide-016.png",
+      "extractedText": "by \nATT&T, Verizon, T-Mobile)\nGather OS integrates with MNO \ntelcos network infrastructure\nGather OS coordinates \nportfolio of personalized telco \nbrands\nTraditional \nTelcos (MNOs)\nTelco \nCustomers’\nDevices\n\nAutonomous Ops\nAI Agents instead of \noperational teams.\n\nEx: AI marketing, support, fraud \nchecks, provisioning, \ntroubleshooting, finance ops\nPersonalized Services\nMoment-level offerings \nfor every persona.",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 17,
+      "pageNumber": 17,
+      "thumbnail": "/slides/slide-017.png",
+      "extractedText": "s for kids, jitter-free \nmeetings for founders, secure \nlow-latency routing for traders, \nscam protection for seniors.\nPredictive Ops\nDefensive and offensive \nops for service quality.\n\nEx: Predictively manage based on \nnetwork behavior, device patterns, \ncustomer context, sentiment, \nlocation shifts, competitor activity\n10\nGather AI unlocks new telco capabilities \nSOLUTION\nBenefits\nRemoves manual cost & \ndelays, produces cleaner",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 18,
+      "pageNumber": 18,
+      "thumbnail": "/slides/slide-018.png",
+      "extractedText": "data\nBenefits\nReduces CAC, lowers churn, \nand maximizes LTV\nBenefits\nMaintains high NPS and \nreduces tech debt\n\nA unified connectivity operating system\nGTM Engine\nCustomer Service Engine\nMission Control\ngather AI Telco Brain\nTelco & Non-Telco Products\nAgentic AI Infrastructure\nPersona Agent\nValue Prop Agent\nSurvey Agent\nMarketing Brief Agent\nBrand Analyzer Agent\nCreative Agent\nCampaign Perf Agent\nExperiment Agent\nCustomer Engage",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 19,
+      "pageNumber": 19,
+      "thumbnail": "/slides/slide-019.png",
+      "extractedText": "Agent\nBusiness KB Agent\nBusiness Policy Agent\nIncident Mgmt Agent\nRemediation Agent\nPrevention Agent\nDeep Research Agent\nCommunications Agent\nCustomer Insight Agent\nFinops Insight Agent\nGrowth Insight Agent\nReporting Agent\nSeismology Agent\nUnit Economics Engine\nRoot Cause Analyzer Agent\nAntenna Agent\nAgentic OrchestrationAgentic Observability & Evaluation\nBusiness Context ManagementBusiness Reasoning & Self-Learning\nFoundation LL",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 20,
+      "pageNumber": 20,
+      "thumbnail": "/slides/slide-020.png",
+      "extractedText": "Ms\nMachine Learning Models & Ops\nCloud & Data Infrastructure\nNetwork SlicingSecuritySIM SwapTravelSafety\nPrivacy\nVet CareCryptoChatGPTEco-FarmIdentity\nOthers\nGather\nConnectivity OS\nTraditional Telco Networks (ex. Owned by \nATT&T, Verizon, T-Mobile)\nTrillions of possibile solutions!\nTrillions of possibile needs!\nTraditional \nTelcos (MNOs)\nTelco \nCustomers’\nDevices\n\nAgentic AI replaces human teams\nSingle system architecture",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 21,
+      "pageNumber": 21,
+      "thumbnail": "/slides/slide-021.png",
+      "extractedText": "co Brain\nTelco\nICP Explorer\nCustomer \nLifecycle\nManager\nProduct / \nValue Prop \nManager\nGTM & \nGrowth\nManager\nUnit \nEconomics\nChampion \nCustomer \nService & AI \nTelco BOSS\n“AI DON DRAPER”\n“AI JOHN LEGERE”\n“AI MARTHA STEWART”\n“AI STEVE JOBS”“AI HOWARD SCHULTZ”\n“AI TOM KELLEY (IDEO)”\nGather AI runs telcos at 1/100th the cost\nSOLUTION\nBrand & Value Prop Mgr\nCustomer Service Comms\nPersona Insights\nGather AI Telco Brain Stack\nTelco & No",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 22,
+      "pageNumber": 22,
+      "thumbnail": "/slides/slide-022.png",
+      "extractedText": "n-Telco Products\nAgentic AI Infrastructure\nPersona Agent\nValue Prop Agent\nBrand Analyzer Agent\nMarketing Brief Agent\nSurvey Agent\nCreative Agent\nCampaign Perf Agent\nExperiment Agent\nCustomer Engagement Agent\nBusiness KB Agent\nBusiness Policy Agent\nIncident Mgmt Agent\nRemediation Agent\nPrevention Agent\nDeep Research Agent\nCommunications Agent\nCustomer Insight Agent\nFinops Insight Agent\nGrowth Insight Agent\nReporting Agent\nSeismolo",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 23,
+      "pageNumber": 23,
+      "thumbnail": "/slides/slide-023.png",
+      "extractedText": "gy Agent\nUnit Economics Engine\nRoot Cause Analyzer Agent\nAntenna Agent\nAgentic OrchestrationAgentic Observability & Evaluation\nBusiness Context ManagementBusiness Reasoning & Self-Learning\nFoundation LLMs\nMachine Learning Models & Ops\nCloud & Data Infrastructure\nNetwork SlicingSecuritySIM SwapTravelSafety\nPrivacy\nVet CareCryptoChatGPTEco-FarmIdentity\nOthers\nGTM Manager\nGrowth Manager\nCS - Incident Manager\nMission Control \nAutomat",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 24,
+      "pageNumber": 24,
+      "thumbnail": "/slides/slide-024.png",
+      "extractedText": "ionPersonalization\n\n\n\nKey is to map right \nproducts to the \nright personas based \non personalization.\nTelco \nProduct \nAdd-ons\nSafety\nNumber Verification\n\n                     2023\n\n\nReal-time Fraud Detection\n\n                     2024\n\nLocation\nGeofencing - children\n\n                     2022\n\n\nProximity Offers\n\n                     2022\n\n\nCrypto\nBlockchain SIM\n\n                     2024\n\n\nCrypto Refills",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 25,
+      "pageNumber": 25,
+      "thumbnail": "/slides/slide-025.png",
+      "extractedText": "3\n\nSpam\nScam Detection\n\n                     2025\n\n\nLine Blocking\n\n                     2022\n\nPrivacy\nIn-app Consent Boards\n\n                     2022\n\n\nLocation Hiding\n\n                     2024\n\nVehicle\nConnected Vehicle Telematics\n\n                     2025\n\n\nConnected Car Services\n\n                     2024\n\n\nMulti-Device\nMulti eSIM Business\n\n                     2024\n\n\nFamily Plans",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 26,
+      "pageNumber": 26,
+      "thumbnail": "/slides/slide-026.png",
+      "extractedText": "n Points Early Bills\n\n                     2021\n\n\nEarn Data for Referrals\n\n                     2021\n\nVirtual Assistant\nAgentic AI Butler\n\n\n                     2025\n\nVoicemail Assistant\n\n                     2025\n\nQoD/Data Slicing\n5G+ Gaming Slice\n\n                     2024\n\n\nEnhanced Video Calling 5G\n\n                     2024\n\nPriority\nFirst Responders Priority\n\n                     2025\n\n\nMedical Wearables Priority",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 27,
+      "pageNumber": 27,
+      "thumbnail": "/slides/slide-027.png",
+      "extractedText": "2024\n\nVirtual Numbers\nAnonymous Number for OTP\n\n                     2025\n\n\nGlobal Virtual Numbers\n\n                     2025\n\nHundreds of telco \nadd-on products \nwithin these \ncategories.\nPRODUCT CAPABILITIES\n\n15\nNo telco can act as one system: Slow, unlovable products\nAPPENDIX - PROBLEM\nSource: Matrixx, 2024",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 28,
+      "pageNumber": 28,
+      "thumbnail": "/slides/slide-028.png",
+      "extractedText": "reless-consolidation-a-historical\nA combination of 100+ stacks...... that continues to haunt\n\n17\nNo telco can act as one system: Why + Implications\nSource: https://trmcdonald.substack.com/p/us-wireless-consolidation-a-historical\nA combination of 100+ stacks...... that continues to haunt",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 29,
+      "pageNumber": 29,
+      "thumbnail": "/slides/slide-029.png",
+      "extractedText": "n \nI leave the country, \nno surprises.”\n“I get a package \nwith mobile + \npet insurance for \npeace of mind.”\n“I save money \nbecause my plan \nchanges automatically \nwhen my usage \ndrops.”\n“AI tools bundled \nwith my plan make \nmy small business \nrun smoother.”\n“My kids stream \nmusic safely \nwithout eating into \nmy plan.”\n“It feels like this \nplan was designed \njust for me.”\nHundreds of Identified \nPotential Customer Segments\nReady P",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 30,
+      "pageNumber": 30,
+      "thumbnail": "/slides/slide-030.png",
+      "extractedText": "ipeline of Most Lucrative \nand Responsive Segments\nUnique Value Prop\nTAM\nCPL Testing\nScale Testing\n\nMarket & \nCompetition\nTelco \nProducts\nEconomics\nNon-Telco \nProducts\nOPTIMIZE\nPRODUCT ENGINE\n\nGather optimizes product design with economics\nThousands of Potential Designs\nOptimized Value Prop\nVALUE PROP ENGINE\nPersona Intelligence\nMarket & Competition\nCustomer needs\nCompetitor pricing\nRegulatory change\nEconomics\nGM%\nCAC\nLTV/CAC\nTel",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 31,
+      "pageNumber": 31,
+      "thumbnail": "/slides/slide-031.png",
+      "extractedText": "co Products\nBusiness Intelligence\n\nHundreds of Telco Products\n●Ex. Fraud detection\n●Child safety\n●ID protection\n●Proximity discounts\n●Multi-device\n●Location\n●Virtual Assistant\n●etc...\nNon-Telco Products\nBusiness Intelligence\n\nDozens of product partners\n●Insurance\n●AI products\n●Streaming media\n●Brand integrations\n↓ ↓ ↓\n↓ ↓ ↓\n\n  INCOMING Connectivity Orchestration Layer",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 32,
+      "pageNumber": 32,
+      "thumbnail": "/slides/slide-032.png",
+      "extractedText": "nnectivity\nIssues\nCustomer\nProblem\nSynch data \nacross devices\nSynchronized pet \nwearable and IoT home \nmonitoring\nAI or Verified \nHuman Source\nReceiving increasing \nvolume of AI-driven \ndata\nLatency \nrequirements\nLess needed by this \npersona type\nSPAM/Phishing\nMust differentiate \nspam/phishing from \ndesired communication\nPrivacy \nrequirements\nLess needed by this \npersona type",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 33,
+      "pageNumber": 33,
+      "thumbnail": "/slides/slide-033.png",
+      "extractedText": "machine \ncommunication\nPermissions \nChecks\nLess needed by this \npersona type\n\nData Access \nRights\nManage incoming \naccess rights based on \ntrust & safety level\nBattery Usage \nPriority\nLimit agent \naccess\nEnsure pet-related AI \nproducts don’t access \nnon-pet personal \ninformation\nAvoid wastage of device \npower by unwanted \nautomated requests\nINCOMINGOUTGOING\n OUTGOING Connectivity Orchestration Layer",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 34,
+      "pageNumber": 34,
+      "thumbnail": "/slides/slide-034.png",
+      "extractedText": "ng...\n\n  INCOMING Connectivity Orchestration Layer\n\nIF YOU’RE A REMOTE FOUNDER\nCustomer\nBenefit\nConnectivity\nIssues\nConnectivity\nIssues\nCustomer\nProblem\nSynch data \nacross devices\nSynchronized family \ndevices and IoT home \nmonitoring\nAI or Verified \nHuman Source\nReceiving increasing \nvolume of AI-driven \ndata\nLatency \nrequirements\nEnsure your critical \nservices get the best \nconnectivity\nSPAM/Phishing\nMust differentiate \nspam/phi",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 35,
+      "pageNumber": 35,
+      "thumbnail": "/slides/slide-035.png",
+      "extractedText": "shing from \ndesired communication\nPrivacy \nrequirements\nLess needed by this \npersona type\n\nM2M \nCommunication\nManage high volume of \nmachine-to-machine \ncommunication\nPermissions \nChecks\nBlock 3rd party apps \ntrying to access \ninappropriate services",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 36,
+      "pageNumber": 36,
+      "thumbnail": "/slides/slide-036.png",
+      "extractedText": "oid wastage of device \npower by unwanted \nautomated requests\nINCOMINGOUTGOING\n OUTGOING Connectivity Orchestration Layer\n\nWhat your telco should be doing...\n\n  INCOMING Connectivity Orchestration Layer\n\nIF YOU’RE A SINGLE PARENT\nCustomer\nBenefit\nConnectivity\nIssues\nConnectivity\nIssues\nCustomer\nProblem\nSynch data \nacross devices\nSynchronized family \ndevices and IoT home \nmonitoring\nAI or Verified \nHuman Source\nReceiving increasing",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 37,
+      "pageNumber": 37,
+      "thumbnail": "/slides/slide-037.png",
+      "extractedText": "volume of AI-driven \ndata\nLatency \nrequirements\nLess needed by this \npersona type\nSPAM/Phishing\nMust differentiate \nspam/phishing from \ndesired communication\nPrivacy \nrequirements\nLess needed by this \npersona type\n\nM2M \nCommunication\nManage high volume of \nmachine-to-machine \ncommunication\nPermissions \nChecks\nBlock 3rd party apps \ntrying to access \ninappropriate services",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 38,
+      "pageNumber": 38,
+      "thumbnail": "/slides/slide-038.png",
+      "extractedText": "d on \ntrust & safety level\nBattery Usage \nPriority\nLimit agent \naccess\nEnsure AI doesn’t \naccess inappropriate \ninformation\nAvoid wastage of device \npower by unwanted \nautomated requests\nINCOMINGOUTGOING\n OUTGOING Connectivity Orchestration Layer\n\nWhat your telco should be doing...\n\n  INCOMING Connectivity Orchestration Layer",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 39,
+      "pageNumber": 39,
+      "thumbnail": "/slides/slide-039.png",
+      "extractedText": "ch data \nacross devices\nLess needed by this \npersona type\n\nAI or Verified \nHuman Source\nReceiving increasing \nvolume of AI-driven \ndata\nLatency \nrequirements\nTrading activity responds \nquickly to market \nopportunities\nSPAM/Phishing\nMust differentiate \nspam/phishing from \ndesired communication\nPrivacy \nrequirements\nConfidence in safe \ncommunication of \nfinancial information.\nM2M \nCommunication\nManage high volume of \nmachine-to-mac",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 40,
+      "pageNumber": 40,
+      "thumbnail": "/slides/slide-040.png",
+      "extractedText": "hine \ncommunication\nPermissions \nChecks\nBlock 3rd party apps \ntrying to access \ninappropriate services\nData Access \nRights\nManage incoming \naccess rights based on \ntrust & safety level\nBattery Usage \nPriority\nLimit agent \naccess\nProtect against AI agent \nsecurity loopholes\nAvoid wastage of device \npower by unwanted \nautomated requests\nINCOMINGOUTGOING\n OUTOGING Connectivity Orchestration Layer",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 41,
+      "pageNumber": 41,
+      "thumbnail": "/slides/slide-041.png",
+      "extractedText": "INCOMING Connectivity Orchestration Layer\n\nIF YOU’RE AN INDEPENDENT SENIOR\nCustomer\nBenefit\nConnectivity\nIssues\nConnectivity\nIssues\nCustomer\nProblem\nSynch data \nacross devices\nSynchronized health \nwearable and IoT home \nmonitoring\nAI or Verified \nHuman Source\nReceiving increasing \nvolume of AI-driven \ndata\nLatency \nrequirements\nLess needed by this \npersona type\nSPAM/Phishing\nMust differentiate \nspam/phishing from \ndesired comm",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 42,
+      "pageNumber": 42,
+      "thumbnail": "/slides/slide-042.png",
+      "extractedText": "unication\nPrivacy \nrequirements\nLess needed by this \npersona type\n\nM2M \nCommunication\nManage high volume of \nmachine-to-machine \ncommunication\nPermissions \nChecks\nBlock 3rd party apps \ntrying to access \ninappropriate services",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 43,
+      "pageNumber": 43,
+      "thumbnail": "/slides/slide-043.png",
+      "extractedText": "d wastage of device \npower by unwanted \nautomated requests\nINCOMINGOUTGOING\n OUTGOING Connectivity Orchestration Layer\n\nWhat your telco should be doing...\n\n$400b\nin the US\n$1.9 trillion\nglobally\nEven modest success is creating unicorns...\nAcquired $1.4bnAcquired $2.3bnAcquired $1.2bnAcquired $1.4bn\n1% mkt share1.5% mkt share1.5% mkt share2.5% mkt share\nThe telco \nindustry is \nmassive",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 44,
+      "pageNumber": 44,
+      "thumbnail": "/slides/slide-044.png",
+      "extractedText": "xecution\n2m Subs\n*previously achieved ~8-10% local market share w/ current team\nOPPORTUNITY\n\nFast track to $1b ARR\nx  $40 ARPU  x  12 months  =\n$1b ARR\n=  less than 1% U.S. Market share \nWe have achieved 5-10x \nof this share multiple times before!*",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 45,
+      "pageNumber": 45,
+      "thumbnail": "/slides/slide-045.png",
+      "extractedText": "rnational Expansion\nTest international expansion\nPhase IV\nGlobal AI Telco\nScale multiple countries / telco buyouts\n500k Subs\n$200m ARR\n5m Subs\n$2b ARR\n50m Subs\n$10-20b ARR\n500m Subs\n$100b+ ARR\nVISION\n\n\n28\nVF- Potential slides for \nInvestor Memo\n\n  INCOMING Connectivity Orchestration Layer",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 46,
+      "pageNumber": 46,
+      "thumbnail": "/slides/slide-046.png",
+      "extractedText": "mily \ndevices and IoT home \nmonitoring\nAI or Verified \nHuman Source\nReceiving increasing \nvolume of AI-driven \ndata\nLatency \nrequirements\nLess needed by this \npersona type\nSPAM/Phishing\nMust differentiate \nspam/phishing from \ndesired communication\nPrivacy \nrequirements\nLess needed by this \npersona type",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 47,
+      "pageNumber": 47,
+      "thumbnail": "/slides/slide-047.png",
+      "extractedText": "access \ninappropriate services\n\n\nData Access \nRights\nManage incoming \naccess rights based on \ntrust & safety level\nBattery Usage \nPriority\nLimit agent \naccess\nEnsure AI doesn’t \naccess inappropriate \ninformation\nAvoid wastage of device \npower by unwanted \nautomated requests\nINCOMINGOUTGOING\n OUTGOING Connectivity Orchestration Layer\n\nWhat your telco should be doing...\n\n  INCOMING Connectivity Orchestration Layer",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 48,
+      "pageNumber": 48,
+      "thumbnail": "/slides/slide-048.png",
+      "extractedText": "TE FOUNDER\nCustomer\nBenefit\nConnectivity\nIssues\nConnectivity\nIssues\nCustomer\nProblem\nSynch data \nacross devices\nSynchronized family \ndevices and IoT home \nmonitoring\nAI or Verified \nHuman Source\nReceiving increasing \nvolume of AI-driven \ndata\nLatency \nrequirements\nEnsure your critical \nservices get the best \nconnectivity\nSPAM/Phishing\nMust differentiate \nspam/phishing from \ndesired communication\nPrivacy \nrequirements\nLess needed",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 49,
+      "pageNumber": 49,
+      "thumbnail": "/slides/slide-049.png",
+      "extractedText": "by this \npersona type\n\nM2M \nCommunication\nManage high volume of \nmachine-to-machine \ncommunication\nPermissions \nChecks\nBlock 3rd party apps \ntrying to access \ninappropriate services\n\n\nData Access \nRights\nManage incoming \naccess rights based on \ntrust & safety level\nBattery Usage \nPriority\nLimit agent \naccess\nEnsure AI doesn’t \naccess inappropriate \ninformation\nAvoid wastage of device \npower by unwanted \nautomated requests\nINCOMIN",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 50,
+      "pageNumber": 50,
+      "thumbnail": "/slides/slide-050.png",
+      "extractedText": "GOUTGOING\n OUTGOING Connectivity Orchestration Layer\n\nWhat your telco should be doing...\n\n  INCOMING Connectivity Orchestration Layer\n\nIF YOU’RE AN ACTIVE TRADER\nCustomer\nBenefit\nConnectivity\nIssues\nConnectivity\nIssues\nCustomer\nProblem\nSynch data \nacross devices\nLess needed by this \npersona type",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 51,
+      "pageNumber": 51,
+      "thumbnail": "/slides/slide-051.png",
+      "extractedText": "o market \nopportunities\nSPAM/Phishing\nMust differentiate \nspam/phishing from \ndesired communication\nPrivacy \nrequirements\nConfidence in safe \ncommunication of \nfinancial information.\nM2M \nCommunication\nManage high volume of \nmachine-to-machine \ncommunication\nPermissions \nChecks\nBlock 3rd party apps \ntrying to access \ninappropriate services\nData Access \nRights\nManage incoming \naccess rights based on \ntrust & safety level\nBattery U",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 52,
+      "pageNumber": 52,
+      "thumbnail": "/slides/slide-052.png",
+      "extractedText": "sage \nPriority\nLimit agent \naccess\nProtect against AI agent \nsecurity loopholes\nAvoid wastage of device \npower by unwanted \nautomated requests\nINCOMINGOUTGOING\n OUTOGING Connectivity Orchestration Layer\n\nWhat your telco should be doing...\n\n  INCOMING Connectivity Orchestration Layer",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 53,
+      "pageNumber": 53,
+      "thumbnail": "/slides/slide-053.png",
+      "extractedText": "alth \nwearable and IoT home \nmonitoring\nAI or Verified \nHuman Source\nReceiving increasing \nvolume of AI-driven \ndata\nLatency \nrequirements\nLess needed by this \npersona type\nSPAM/Phishing\nMust differentiate \nspam/phishing from \ndesired communication\nPrivacy \nrequirements\nLess needed by this \npersona type",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 54,
+      "pageNumber": 54,
+      "thumbnail": "/slides/slide-054.png",
+      "extractedText": "access \ninappropriate services\n\nData Access \nRights\nManage incoming \naccess rights based on \ntrust & safety level\nBattery Usage \nPriority\nLimit agent \naccess\nEnsure pet-related AI \nproducts don’t access \nnon-pet personal \ninformation\nAvoid wastage of device \npower by unwanted \nautomated requests\nINCOMINGOUTGOING\n OUTGOING Connectivity Orchestration Layer\n\nWhat your telco should be doing...",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 55,
+      "pageNumber": 55,
+      "thumbnail": "/slides/slide-055.png",
+      "extractedText": "eatures based on segments & their \nlifestyle\nFoundation\nUniversal for all segments\nPersonalization\nComponents / features provide emotional \ndifferentiator & feel personal\nWe have ~2 levels \nof the stack \nautomated\n100% Automated\n\n40% Automated\n\n60% Automated\n\nTECHNOLOGY EXTENSIBILITY\nReusable foundation, lifestyle, and \npersonalization infrastructure",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 56,
+      "pageNumber": 56,
+      "thumbnail": "/slides/slide-056.png",
+      "extractedText": "LITY\nLifestyle\nPick & choose components / features based on segments & their lifestyle\nFoundation\nUniversal for all segments\nPersonalisation\nComponents / features to provide emotional \ndifferentiator & make it feel personal\nWe have ~2 levels \nof the stack \nautomated\n100% Automated\n\n40% Automated\n\n60% Automated\n\n34\n\nAgentic AI Telco\nWORLD’S FIRST\nInvestor Presentation\nCONFIDENTIAL\n35",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 57,
+      "pageNumber": 57,
+      "thumbnail": "/slides/slide-057.png",
+      "extractedText": "under & CEO\nFounded telco unicorn Circles\n$3b pre-IPO\nScaled to 15 countries\n\nCircles investors\nAlex Cheng\nCTO\n\nTEAM\nJasmin Young\nAI Ops & \nObservability\nDelbert Ty\nHead of Growth \nPlatform\nTBA\nUS Telco \nProduct Lead\nGuang Yang\nAI Systems\nLead\nWaqas Rasul\nTelco Platform \nLead\nVirender Verma\nCustomer Experience \nProduct Lead\nWade Oosterman\nEx- Vice Chairman, \nBell Canada\nClaire Cui\nFellow, \nGoogle Deepmind\nGlenn Lurie\nEx-CEO, \nAT&",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 58,
+      "pageNumber": 58,
+      "thumbnail": "/slides/slide-058.png",
+      "extractedText": "T Mobility\nCTO, Baidu Search; Scaled $15bn ad revenue \nCTO, VIP Kid; Asia’s largest edtech\n\nAdvisors (Gather)\n\n$400b\nin the US\n$1.9 trillion\nglobally\nEven modest success is creating unicorns...\nAcquired $1.4bnAcquired $2.3bnAcquired $1.2bnAcquired $1.4bn\n1% mkt share1.5% mkt share1.5% mkt share2.5% mkt share\nThe telco \nindustry is \nmassive",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 59,
+      "pageNumber": 59,
+      "thumbnail": "/slides/slide-059.png",
+      "extractedText": "ing \nMedia\n48\nLow customer satisfaction\n(NPS)\n\nINDUSTRY CHALLENGE\n$2 trillion telco industry \nis commoditized & inefficient\n\nCrypto bros\nIndependent Senior\nCore telco services plus persona customizations:\nFree 24/7 vetcare + \npet IoT location tracking\nHealth band IoT +\nfall/heart attack alerts + \nfraud call protection\n\nSIM Swap/ID protection + \nencryption & location masking + \ncrypto wallet integration",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 60,
+      "pageNumber": 60,
+      "thumbnail": "/slides/slide-060.png",
+      "extractedText": "ly basic telco\nINITIAL WEDGE\nPersona-focused telcos solve real problems \n\nCrypto bros\nRemote Founder\nCore telco services plus persona customizations:\nChild safety features + \nmulti-device management\nUltra-low latency +\nfraud/ID theft protection +\nmulti-device management\n\nSIM Swap/ID protection + \nencryption & location masking + \ncrypto wallet integration",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 61,
+      "pageNumber": 61,
+      "thumbnail": "/slides/slide-061.png",
+      "extractedText": "telcos solve real problems \n\nGTM ENGINE\nRapid & cheap iterative testing trims GTM risk \nMillions of possibilities\n\n100s of ICPs\n100s of\nMessages\n100s of \nValue Props\n100s of\nChannels\nCPL\nCost\nSpeed\n↓\n↑\nMarketing &\nCreatives \nOptimization\nFDT Execution\nFDT Performance\nAnalysis\nBrand & \nValue Prop\nOptimization\n2 Months   < 1 HOUR\n2 Months  < 1 DAY\n1 Month   < 1 HOUR\n1 Month   < 1 HOUR\nIdentifies winning \nICP x Value Prop \ncombinat",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 62,
+      "pageNumber": 62,
+      "thumbnail": "/slides/slide-062.png",
+      "extractedText": "ion\nIdentifies low CAC \npockets of growth\n\nTechnologyMarketing\nDecision MakingOperations\nMISSION \nCONTROL\n20k customer facing staff\n10k staff for incident management\n3000 low foot fall stores\nZero human touch\nzero humans / automated\nReally where customers are -> screens\n500-700 IT systems\nphysical SIM\nOne operating system\neSIM only\nBCG study to learn”\n$100k oper ad\nAI antenna\n$10 / ad\nepartments in silos\nMonthly leadership meetin",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 63,
+      "pageNumber": 63,
+      "thumbnail": "/slides/slide-063.png",
+      "extractedText": "gs\n6-month product cycles\nSingle, unified brain\nDaily decisions\n2-week product cycles\nINTELLIGENCE\n\nKey is to map right \nproducts to the \nright personas based \non personalization.\nTelco \nProduct \nAdd-ons\nSafety\nNumber Verification\n\n                     2023\n\n\nReal-time Fraud Detection\n\n                     2024\n\nLocation\nGeofencing - children\n\n                     2022\n\n\nProximity Offers\n\n                     2022",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 64,
+      "pageNumber": 64,
+      "thumbnail": "/slides/slide-064.png",
+      "extractedText": "hain SIM\n\n                     2024\n\n\nCrypto Refills\n\n                     2023\n\nSpam\nScam Detection\n\n                     2025\n\n\nLine Blocking\n\n                     2022\n\nPrivacy\nIn-app Consent Boards\n\n                     2022\n\n\nLocation Hiding\n\n                     2024\n\nVehicle\nConnected Vehicle Telematics\n\n                     2025\n\n\nConnected Car Services\n\n                     2024\n\n\nMulti-Device\nMulti eSIM Business",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 65,
+      "pageNumber": 65,
+      "thumbnail": "/slides/slide-065.png",
+      "extractedText": "2024\n\n\nFamily Plans\n\n                     2025\nEarn Rewards\nEarn Points Early Bills\n\n                     2021\n\n\nEarn Data for Referrals\n\n                     2021\n\nVirtual Assistant\nAgentic AI Butler\n\n\n                     2025\n\nVoicemail Assistant\n\n                     2025\n\nQoD/Data Slicing\n5G+ Gaming Slice\n\n                     2024\n\n\nEnhanced Video Calling 5G\n\n                     2024",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 66,
+      "pageNumber": 66,
+      "thumbnail": "/slides/slide-066.png",
+      "extractedText": "rs Priority\n\n                     2025\n\n\nMedical Wearables Priority\n\n                     2024\n\nVirtual Numbers\nAnonymous Number for OTP\n\n                     2025\n\n\nGlobal Virtual Numbers\n\n                     2025\n\nHundreds of telco \nadd-on products \nwithin these \ncategories.\nPRODUCT CAPABILITIES\n\nAgentic talent “dream team”\nSystem architecture",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 67,
+      "pageNumber": 67,
+      "thumbnail": "/slides/slide-067.png",
+      "extractedText": "Manager\nGTM & \nGrowth\nManager\nUnit \nEconomics\nChampion \nCustomer \nService & AI \nTelco BOSS\n“AI DON DRAPER”\n“AI JOHN LEGERE”\n“AI MARTHA STEWART”\n“AI STEVE JOBS”“AI HOWARD SCHULTZ”\n“AI TOM KELLEY (IDEO)”\nGather AI personalizes telcos at 1/10th the cost\nSOLUTION\nBrand & Value Prop Mgr\nCustomer Service Comms\nPersona Insights\nGather AI Telco Brain Stack\nTelco & Non-Telco Products\nAgentic AI Infrastructure\nPersona Agent\nValue Prop Ag",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 68,
+      "pageNumber": 68,
+      "thumbnail": "/slides/slide-068.png",
+      "extractedText": "ent\nBrand Analyzer Agent\nMarketing Brief Agent\nSurvey Agent\nCreative Agent\nCampaign Perf Agent\nExperiment Agent\nCustomer Engagement Agent\nBusiness KB Agent\nBusiness Policy Agent\nIncident Mgmt Agent\nRemediation Agent\nPrevention Agent\nDeep Research Agent\nCommunications Agent\nCustomer Insight Agent\nFinops Insight Agent\nGrowth Insight Agent\nReporting Agent\nSeismology Agent\nUnit Economics Engine\nRoot Cause Analyzer Agent\nAntenna Agent",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 69,
+      "pageNumber": 69,
+      "thumbnail": "/slides/slide-069.png",
+      "extractedText": "Agentic OrchestrationAgentic Observability & Evaluation\nBusiness Context ManagementBusiness Reasoning & Self-Learning\nFoundation LLMs\nMachine Learning Models & Ops\nCloud & Data Infrastructure\nNetwork SlicingSecuritySIM SwapTravelSafety\nPrivacy\nVet CareCryptoChatGPTEco-FarmIdentity\nOthers\nGTM Manager\nGrowth Manager\nCS - Incident Manager\nMission Control \nAutomationPersonalization",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 70,
+      "pageNumber": 70,
+      "thumbnail": "/slides/slide-070.png",
+      "extractedText": "R SERVICE OPPORTUNITIES\n\n\nCES score    →\nChurn risk         →Lifetime reduction         →\n(5 year base)\nSimple Cases\nComplex Cases\n2-3         →\n3-5%         →\n~3 months     →\n$120\n4-6         →\n15-20%    →\n~1 year                 →\n$480\nMore time and \neffort required \nfrom customers\nCustomers \nmore frustrated; \nresolution lower\n+ Add.  losses from \nnegative word of mouth \nand social media\nLTV loss\n@ $40 ARPU",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 71,
+      "pageNumber": 71,
+      "thumbnail": "/slides/slide-071.png",
+      "extractedText": "vice costs \nare due to complex cases\nCUSTOMER SERVICE OPPORTUNITIES\n\n\n\nAverage time       XCost / minute        =Cost / case        XVolume        =\nof cases\nSimple Cases\nComplex Cases\n5 mins       X\n$1 / min    =\n$5                  X\n90%      =\n30 mins   X$5 / min   =\n\n$150           X\n\n10%       =\nLonger comms; \ndelays from routing\nSupervisor \nand staff from \nmultiple functions\nCost per\n100 cases\n$450\n$1,500\n~25%\n~75%",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 72,
+      "pageNumber": 72,
+      "thumbnail": "/slides/slide-072.png",
+      "extractedText": "Scale first brands in US\nTest tech, execution\n2m Subs\n*previously achieved ~8-10% local market share w/ current team\nOPPORTUNITY\n\nFast track to $1b ARR\nx  $40 ARPU  x  12 months  =\n$1b ARR\n=  less than 1% U.S. Market share \nWe have achieved 5-10x \nof this share multiple times before!*\n\n\nMarket & \nCompetition\nTelco \nProducts\nEconomics\nNon-Telco \nProducts\nOPTIMIZE\nPRODUCT ENGINE",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 73,
+      "pageNumber": 73,
+      "thumbnail": "/slides/slide-073.png",
+      "extractedText": "sands of Potential Designs\nOptimized Value Prop\nVALUE PROP ENGINE\nPersona Intelligence\nMarket & Competition\nCustomer needs\nCompetitor pricing\nRegulatory change\nEconomics\nGM%\nCAC\nLTV/CAC\nTelco Products\nBusiness Intelligence\n\nHundreds of Telco Products\n●Ex. Fraud detection\n●Child safety\n●ID protection\n●Proximity discounts\n●Multi-device\n●Location\n●Virtual Assistant\n●etc...\nNon-Telco Products\nBusiness Intelligence",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 74,
+      "pageNumber": 74,
+      "thumbnail": "/slides/slide-074.png",
+      "extractedText": "partners\n●Insurance\n●AI products\n●Streaming media\n●Brand integrations\n↓ ↓ ↓\n↓ ↓ ↓\n\nOpportunity to create the world’s largest telco\nPhase I\nScale first two brands in US\nTest tech, execution \nPhase II\nScale past 1% in US market\nTest multi-brand scaling\nPhase III\nInternational Expansion\nTest international expansion\nPhase IV\nGlobal AI Telco\nScale multiple countries / telco buyouts\n500k Subs\n$200m ARR\n5m Subs\n$2b ARR\n50m Subs\n$10-20b",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 75,
+      "pageNumber": 75,
+      "thumbnail": "/slides/slide-075.png",
+      "extractedText": "ARR\n500m Subs\n$100b+ ARR\nVISION\n\n\nINDEPENDENT SENIOR\nAI or Verified \nHuman Source?\nSPAM?\nPhishing?\nAccess Rights?\nBattery Usage \nPriority?\nSynch across \ndevices\nLatency \nrequirements\nPrivacy \nrequirements\nPermissions \nconduits\nLimited agent \naccess\nUse Cases",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 76,
+      "pageNumber": 76,
+      "thumbnail": "/slides/slide-076.png",
+      "extractedText": "rmissions \nconduits\nLimited agent \naccess\n\nINDUSTRY CHALLENGE\nAI or Verified \nHuman Source?\nSPAM?\nPhishing?\nAccess Rights?\nBattery Usage \nPriority?\nSynch across \ndevices\nLatency \nrequirements\nPrivacy \nrequirements\nPermissions \nconduits\nLimited agent \naccess",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 77,
+      "pageNumber": 77,
+      "thumbnail": "/slides/slide-077.png",
+      "extractedText": "ons \nconduits\nLimited agent \naccess\n\nINDEPENDENT SENIOR\nAI or Verified \nHuman Source?\nSPAM?\nPhishing?\nAccess Rights?\nBattery Usage \nPriority?\nSynch data \nacross devices\nLatency \nrequirements\nPrivacy \nrequirements\nPermissions \nChecks\nLimited agent \naccess\nCustomer\nProblem\nMay have tablet or \nhealth-tracking \nwearable\nHealth-related alerts \nrequire priority network \nconnectivity\nSeniors may not be \nfully aware of AI tools’ \nprivacy",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 78,
+      "pageNumber": 78,
+      "thumbnail": "/slides/slide-078.png",
+      "extractedText": "risks\nMake sure apps aren’t \ntrying to access \ninappropriate services\nMassive growth in AI \nagents initiating \nautomated actions a \nrisk for financial \ninformation & accounts\nOutgoing \nConnectivity\nIssues\nIncoming \nConnectivity\nIssues\nExplosion of AI means \ndevices hit by high \nvolume of AI-driven \nrequests\nCustomer\nProblem\nSystem needs to \ndifferentiate potential \nspam from desired \ncommunication\nSystem needs to \nprotect user f",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 79,
+      "pageNumber": 79,
+      "thumbnail": "/slides/slide-079.png",
+      "extractedText": "rom \nautomated phishing\nAccess rights need to \nbe granted based on \nanalysis of source trust \nand safety\nAvoid wastage of device \npower by unwanted \nAI-automated requests\n\nPET OWNER\nAI or Verified \nHuman Source?\nSPAM?\nPhishing?\nAccess Rights?\nBattery Usage \nPriority?\nSynch data \nacross devices\nLatency \nrequirements\nPrivacy \nrequirements\nPermissions \nChecks\nLimited agent \naccess\nCustomer\nProblem\nMay have pet wearable \nand IoT home",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 80,
+      "pageNumber": 80,
+      "thumbnail": "/slides/slide-080.png",
+      "extractedText": "monitoring\nLess needed by this \ncustomer type\nLess needed by this \ncustomer type\nLess needed by this \ncustomer type\nEnsure pet-related AI \nproducts don’t access \nnon-pet personal \ninformation\nOutgoing \nConnectivity\nIssues\nIncoming \nConnectivity\nIssues\nExplosion of AI means \ndevices hit by high \nvolume of AI-driven \nrequests\nCustomer\nProblem\nSystem needs to \ndifferentiate potential \nspam from desired \ncommunication\nSystem needs",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 81,
+      "pageNumber": 81,
+      "thumbnail": "/slides/slide-081.png",
+      "extractedText": "to \nprotect user from \nautomated phishing\nAccess rights need to \nbe granted based on \nanalysis of source trust \nand safety\nAvoid wastage of device \npower by unwanted \nAI-automated requests\n\n56\n\nAgentic AI Telco\nWORLD’S FIRST\nInvestor Presentation\nCONFIDENTIAL\n57\n\nTelco + AI dream team\nAbhishek Gupta\nFounder & CEO\nFounded telco unicorn Circles\n$2.5b pre-IPO\nScaled to 15 countries\n\nCircles investors\nAlex Cheng\nCTO",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 82,
+      "pageNumber": 82,
+      "thumbnail": "/slides/slide-082.png",
+      "extractedText": "g\nAI Ops & \nObservability\nDelbert Ty\nHead of Growth \nPlatform\nTBA\nUS Telco \nProduct Lead\nGuang Yang\nAI Systems\nLead\nWaqas Rasul\nTelco Platform \nLead\nVirender Verma\nCustomer Experience \nProduct Lead\nWade Oosterman\nEx- Vice Chairman, \nBell Canada\nClaire Cui\nFellow, \nGoogle Deepmind\nGlenn Lurie\nEx-CEO, \nAT&T Mobility\nCTO, Baidu Search; Scaled $10bn ad revenue \nCTO, VIP Kid; Asia’s largest edtech\n\nAdvisors (Gather)\n58",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 83,
+      "pageNumber": 83,
+      "thumbnail": "/slides/slide-083.png",
+      "extractedText": "take to create a \ndominant global telco?\n59\nAMBITION\n\n-5\nLow \nLTV / CAC\nLow \nROIC\n12\n15\nTelcosAirlinesHealth \nInsurance\n60\n~2x\n6-8%\n29\n43\n48\nStreaming \nMedia\n48\nNPS\nINDUSTRY CHALLENGE\n$2 trillion telco industry \nis commoditized & inefficient\n\nAgentic talent “dream team”\nSystem architecture",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 84,
+      "pageNumber": 84,
+      "thumbnail": "/slides/slide-084.png",
+      "extractedText": "Customer \nService & AI \nTelco BOSS\n“AI DON DRAPER”\n“AI JOHN LEGERE”\n“AI MARTHA STEWART”\n“AI STEVE JOBS”“AI HOWARD SCHULTZ”\n“AI TOM KELLEY (IDEO)”\nGather AI personalizes telcos at 1/10th the cost\nSOLUTION\nBrand & Value Prop Mgr\nCustomer Service Comms\nPersona Insights\nGather AI Telco Brain Stack\nTelco & Non-Telco Products\nAgentic AI Infrastructure\nPersona Agent\nValue Prop Agent\nBrand Analyzer Agent\nMarketing Brief Agent\nSurvey Agen",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 85,
+      "pageNumber": 85,
+      "thumbnail": "/slides/slide-085.png",
+      "extractedText": "t\nCreative Agent\nCampaign Perf Agent\nExperiment Agent\nCustomer Engagement Agent\nBusiness KB Agent\nBusiness Policy Agent\nIncident Mgmt Agent\nRemediation Agent\nPrevention Agent\nDeep Research Agent\nCommunications Agent\nCustomer Insight Agent\nFinops Insight Agent\nGrowth Insight Agent\nReporting Agent\nSeismology Agent\nUnit Economics Engine\nRoot Cause Analyzer Agent\nAntenna Agent\nAgentic OrchestrationAgentic Observability & Evaluation\nB",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 86,
+      "pageNumber": 86,
+      "thumbnail": "/slides/slide-086.png",
+      "extractedText": "usiness Context ManagementBusiness Reasoning & Self-Learning\nFoundation LLMs\nMachine Learning Models & Ops\nCloud & Data Infrastructure\nNetwork SlicingSecuritySIM SwapTravelSafety\nPrivacy\nVet CareCryptoChatGPTEco-FarmIdentity\nOthers\nGTM Manager\nGrowth Manager\nCS - Incident Manager\nMission Control \nAutomationPersonalization\n61",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 87,
+      "pageNumber": 87,
+      "thumbnail": "/slides/slide-087.png",
+      "extractedText": "t IoT location tracking\nHealth band IoT +\nfall/heart attack alerts + \nfraud call protection\n\nSIM Swap/ID protection + \nencryption & location masking + \ncrypto wallet integration\n\n\nBEFORE \nAFTER\nCat-moms\n62\nOnly basic telco\nINITIAL WEDGE\nPersona-focused telcos solve real problems \n\nCat moms\n(Our first ICP)\n10k sign ups in 10 days\n1/5th industry CAC\n90% lower opex\n50% higher ARPU\nLTV \nCAC\n=\n10x",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 88,
+      "pageNumber": 88,
+      "thumbnail": "/slides/slide-088.png",
+      "extractedText": "UTCOMES\n10x better offering and economics\n\n64\nGTM ENGINE\nRapid & cheap iterative testing trims GTM risk \nMillions of possibilities\n\n100s of ICPs\n100s of\nMessages\n100s of \nValue Props\n100s of\nChannels\nCPL\nCost\nSpeed\n↓\n↑\nMarketing &\nCreatives \nOptimization\nFDT Execution\nFDT Performance\nAnalysis\nBrand & \nValue Prop\nOptimization\n2 Months   < 1 HOUR\n2 Months  < 1 DAY\n1 Month   < 1 HOUR\n1 Month   < 1 HOUR\nIdentifies winning \nICP x Valu",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 89,
+      "pageNumber": 89,
+      "thumbnail": "/slides/slide-089.png",
+      "extractedText": "e Prop \ncombination\nIdentifies low CAC \npockets of growth\n\n$0 upfront capital outlay\n\nNegative working capital\n\nLow break-even point\nExclusive deal with       \nRevenue share agreement\n\nPremium 5G nationwide\n\nNo minimum revenue \ncommitment\n\n65\nNETWORK ACCESS\nRisk-free access to underlying infra",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 90,
+      "pageNumber": 90,
+      "thumbnail": "/slides/slide-090.png",
+      "extractedText": "STOP #1\n\nRaising $15m to create \na $200m ARR beachhead\nx  $35 ARPU  x  12 months  =\n$200m\nARR\n=  ~0.1% Market share \nWe have achieved 10-50x \nof this multiple times before!*\n\n\nOpportunity to create the world’s largest telco\nPhase I\nScale first two brands in US\nTest tech, execution \nPhase II\nScale past 1% in US market\nTest multi-brand scaling\nPhase III\nInternational Expansion\nTest international expansion\nPhase IV\nGlobal AI Telco\nS",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 91,
+      "pageNumber": 91,
+      "thumbnail": "/slides/slide-091.png",
+      "extractedText": "cale multiple countries / telco buyouts\n500k Subs\n$200m ARR\n5m Subs\n$2b ARR\n50m Subs\n$10-20b ARR\n500m Subs\n$100b+ ARR\nVISION\n\n67\n\n68\nPD Appendix\n\nHouse of brands\nLVMH is a house of luxury brands...\nWine & AlcoholFashion & Accessories\nPerfume & \nCosmetics\nWatches & Jewelry\nDistribution \nSelective\nOther Activity\n...gather is a house of telco brands. \nBelief-Driven",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 92,
+      "pageNumber": 92,
+      "thumbnail": "/slides/slide-092.png",
+      "extractedText": "itage-Rooted\nEntertainment-Led\nSOLUTION\n\nGather optimizes product design with economics\nValue Prop Engine - How it works slide\n\n\nThousands of Potential Designs\nOptimized Value Prop Report\nVALUE PROP ENGINE\nVALUE PROP ENGINE\nPersona Brief\nMarket & Competition\nCustomer needs\nCompetitor pricing\nRegulatory change\nEconomics\nGM%\nCAC\nLTV/CAC\nTelco Products\nBusiness Intelligence",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 93,
+      "pageNumber": 93,
+      "thumbnail": "/slides/slide-093.png",
+      "extractedText": "ety\n●ID protection\n●Proximity discounts\n●Multi-device\n●Location\n●Virtual Assistant\n●etc...\nNon-Telco Products\nBusiness Intelligence\n\nDozens of product partners\n●Insurance\n●AI products\n●Streaming media\n●Brand integrations\n↓ ↓ ↓\n↓ ↓ ↓\nMarket & \nCompetition\nTelco \nProducts\nEconomics\nNon-Telco \nProducts\nOPTIMIZE\n70",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 94,
+      "pageNumber": 94,
+      "thumbnail": "/slides/slide-094.png",
+      "extractedText": "erification\n\n                     2023\n\n\nReal-time Fraud Detection\n\n                     2024\n\nLocation\nGeofencing - children\n\n                     2022\n\n\nProximity Offers\n\n                     2022\n\n\nCrypto\nBlockchain SIM\n\n                     2024\n\n\nCrypto Refills\n\n                     2023\n\nSpam\nScam Detection\n\n                     2025\n\n\nLine Blocking\n\n                     2022\n\nPrivacy\nIn-app Consent Boards",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 95,
+      "pageNumber": 95,
+      "thumbnail": "/slides/slide-095.png",
+      "extractedText": "2022\n\n\nLocation Hiding\n\n                     2024\n\nVehicle\nConnected Vehicle Telematics\n\n                     2025\n\n\nConnected Car Services\n\n                     2024\n\n\nMulti-Device\nMulti eSIM Business\n\n                     2024\n\n\nFamily Plans\n\n                     2025\nEarn Rewards\nEarn Points Early Bills\n\n                     2021\n\n\nEarn Data for Referrals\n\n                     2021\n\nVirtual Assistant\nAgentic AI Butler",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 96,
+      "pageNumber": 96,
+      "thumbnail": "/slides/slide-096.png",
+      "extractedText": "2025\n\nVoicemail Assistant\n\n                     2025\n\nQoD/Data Slicing\n5G+ Gaming Slice\n\n                     2024\n\n\nEnhanced Video Calling 5G\n\n                     2024\n\nPriority\nFirst Responders Priority\n\n                     2025\n\n\nMedical Wearables Priority\n\n                     2024\n\nVirtual Numbers\nAnonymous Number for OTP\n\n                     2025\n\n\nGlobal Virtual Numbers\n\n                     2025",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 97,
+      "pageNumber": 97,
+      "thumbnail": "/slides/slide-097.png",
+      "extractedText": "ndreds of telco \nadd-on products \nwithin these \ncategories.\nPRODUCT CAPABILITIES\n\nLearning like Uber, but faster and borderless\nCity 1\nSF Bay Area\nPop. 4.6m\nPersona 1\n‘Cat Moms’\nPop. 7m\nCity 3\nMetro Seattle\nPop.4.2m\nPersona 2\n‘STEM Dads’\nPop.8m\nUBER ON STEROIDS",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 98,
+      "pageNumber": 98,
+      "thumbnail": "/slides/slide-098.png",
+      "extractedText": "y 4\nMetro Chicago\nPop. 9.0m\n\n\n\nPersona 3\n‘Eco Warriors’\nPop. 25m\n\n\n\nCity 2\nNew York City\nPop. 9.0m\nPersona 4\n‘Crypto Bros’\nPop. 15m\n\n\n\nCity 5\nMetro DC\nPop. 6.3m\n\n\nPersona 5\n‘NFL Super Fans’\nPop. 20m\n\n\nTIME\nCUSTOMERS\n\n72",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 99,
+      "pageNumber": 99,
+      "thumbnail": "/slides/slide-099.png",
+      "extractedText": "Personalisation\nComponents / features to provide emotional \ndifferentiator & make it feel personal\nWe have ~2 levels of \nthe stack automated\n100% Automated\n\n40% Automated\n\n60% Automated\n\n73\n\nRaising \n$15m \nto reach \n$200m ARR\n30%\nAI-Agentic \nInfrastructure\n23%\nMarketing & \nExecution\n23%\nCloud & Data \nInfrastructure\n8%\nGeneral & \nAdministrative\n9%\nLegal & Compliance\n7%\nEnterprise Applications\n& Security\nExpanding our \nAI Telco Br",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 100,
+      "pageNumber": 100,
+      "thumbnail": "/slides/slide-100.png",
+      "extractedText": "ain\n\nMarketing spend \ntightly adjustable \nbased on CPL\n\nAchieve $90 million ARR\nUSE OF FUNDS\n74\n\nThree Vs of \nProfitable Growth\n\nVOLUME\nVELOCITY\nVARIETY\nMarketing\ncreatives\nMarketing testing, \nvalidation, and \nexecution\nValue \npropositions\nMARKETING ENGINE\nOptimized Unit Economics\n●Maximize ARPU\n●Minimize CAC\n●Maximize customer affinity\n●Minimize churn\n\n75",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 101,
+      "pageNumber": 101,
+      "thumbnail": "/slides/slide-101.png",
+      "extractedText": "er facing staff\n10k staff for incident management\n3000 low foot fall stores\nZero human touch\nzero humans / automated\nReally where customers are -> screens\n500-700 IT systems\nphysical SIM\nOne operating system\neSIM only\nBCG study to learn”\n$100k oper ad\nAI antenna\n$10 / ad\nepartments in silos\nMonthly leadership meetings\n6-month product cycles\nSingle, unified brain\nDaily decisions\n2-week product cycles\n76",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 102,
+      "pageNumber": 102,
+      "thumbnail": "/slides/slide-102.png",
+      "extractedText": "ALUE PROPOSITION\nTELCO PRODUCTS\nNON-TELCO PRODUCTS\nEXTENSIBILITY\n●Multi-SIM: Pet IoT collar\n●Location: Geofencing alerts\n●AI Assistant via Call & Text: \nPet Questions\n●24/7 wetcare\n●Pet vitamins\n●Pet wellness & care\n●Other cat owning personas\n●Dog owners, ie. “Dog Dads”\n●Other animal owners\nTAM\n●45m US cat households\n●60m dog households\n77",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 103,
+      "pageNumber": 103,
+      "thumbnail": "/slides/slide-103.png",
+      "extractedText": "integration\n●SPAM & Fraud detection\n●AI Assistant via Call & Text\n●Home fall detection IoT\n\n\n●24/7 telehealth\n●Vitamins\n●Wellness\n●Health tracker\n●Medical emergency detection\n\n\n●Elderly couples\n●Elderly living with families\n●Retirement home residents\n\nTAM\n●20m people 60+ years old \nliving alone in US\n\n\n\n78\nPERSONA VALUE PROPOSITION",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 104,
+      "pageNumber": 104,
+      "thumbnail": "/slides/slide-104.png",
+      "extractedText": "king\n●ID Theft Protection\n●Added Encryption\n●Integrated crypto wallets\n●NFT library\n●Earn tokens as rewards\n●Web 3 tech enthusiasts\n●Degens/Crypto bros\n●NFT Enthusiasts\n●Mature crypto traders\nTAM\n●15m crypto traders in the US\n79\nPERSONA VALUE PROPOSITION",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 105,
+      "pageNumber": 105,
+      "thumbnail": "/slides/slide-105.png",
+      "extractedText": "Pet Questions\n●24/7 vetcare\n●Pet vitamins\n●Pet wellness & care\n●Other cat owning personas\n●Dog owners, ie. “Dog Dads”\n●Other animal owners\nTAM\n●45m US cat households\n●60m dog households\n80\n\nElderly living alone\nTELCO PRODUCTS\nNON-TELCO PRODUCTS\nEXTENSIBILITY\n●Health bracelet IoT \nintegration\n●SPAM & Fraud detection\n●AI Assistant via Call & Text\n●Home fall detection IoT",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 106,
+      "pageNumber": 106,
+      "thumbnail": "/slides/slide-106.png",
+      "extractedText": "ical emergency detection\n\n\n●Elderly couples\n●Elderly living with families\n●Retirement home residents\n\nTAM\n●20m people 60+ years old \nliving alone in US\n\n\n\nVALUE PROPOSITION EXAMPLE\n81\n\nCrypto traders\nVALUE PROPOSITION EXAMPLE\nTELCO PRODUCTS\nNON-TELCO PRODUCTS\nEXTENSIBILITY\n●SIM Swap Protection\n●Location Masking\n●ID Theft Protection\n●Added Encryption\n●Integrated crypto wallets\n●NFT library\n●Earn tokens as rewards\n●Web 3 tech enthu",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 107,
+      "pageNumber": 107,
+      "thumbnail": "/slides/slide-107.png",
+      "extractedText": "siasts\n●Degens/Crypto bros\n●NFT Enthusiasts\n●Mature crypto traders\nTAM\n●15m crypto traders in the US\n82\n\n83\nXXXX\nGather compresses operational footprint \nto create LT moat\nBEFORE \nAFTER\nComplex \ndomain \nknowhow\nLaborious\nScalable\nX\n100s \npersonas\n\nEND OF PITCH DECK SLIDES\n84",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 108,
+      "pageNumber": 108,
+      "thumbnail": "/slides/slide-108.png",
+      "extractedText": "SIM, physical SIM\n●No contract \nCore Modules (Parity)\n●Flexible Group Plans: Shared \ndata across multi-lines → \ndesigned for families & groups\n●Multi-SIM: Shared data across \ndevices\n●Data Rollover\n●Spam Protector: Calls, SMS\n●Roaming: Data, calls & SMS\nKey Differentiator\n●Onboarding: No KYC, 2-click \ncheckout\n●1-click eSIM install & activation\n●Switch network for coverage\n●Bill shock protector: Disable \nroaming, IDD, carrier bil",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 109,
+      "pageNumber": 109,
+      "thumbnail": "/slides/slide-109.png",
+      "extractedText": "ling, \nconfigure threshold & alerts\n●ScamShield app for calls & \nSMS: Protect spam, call \nsummary, Virtual Receptionist, \nEnhanced Caller ID & more\nPERSONA EXTENSIBILITY\n85\n\nLifestyle Stack: Components / features based on segments + lifestyle (1/2)",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 110,
+      "pageNumber": 110,
+      "thumbnail": "/slides/slide-110.png",
+      "extractedText": "eligious media & app bundles\n●Personalised community \ndriven news & updates\nCause-Driven Identity\n●Donate data or via bill\n●Privacy: e2e-encrypted calls\n●Emergency / SOS support\n●Carbon Offset Tracker\n●Cause driven data rewards\n●Virtual Number via app\n●Location Obfuscation\n●Pronoun Customization\n●Public Impact Dashboard: \nTrack collective impact\n●Personalised community \ndriven news & updates\nLifestyle-as-Identity\n●Wearable & IoT",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 111,
+      "pageNumber": 111,
+      "thumbnail": "/slides/slide-111.png",
+      "extractedText": "integrated \ndata pack\n●24x7 Pet Care\n●Action-led-rewards: Gamified \nchallenges to trigger daily \nmicro-engagements\n●AI Assistant\n●White-labelled cloud storage \nfor extra content backup\n●Bundles: Wellness, travel, \nentertainment & more\n●Health driven data rewards\n●Local Discovery for deals, food \n& more lifestyle choices\nPERSONA EXTENSIBILITY\n86\n\nLifestyle Stack: Components / features based on segments + lifestyle (2/2)",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 112,
+      "pageNumber": 112,
+      "thumbnail": "/slides/slide-112.png",
+      "extractedText": "Rooted Identity\n●Multi-lingual support\n●Global packs for call & data\n●Content packs: Culturally \naligned media & app bundles\n●Low-fee remittance\n●Remittance led data rewards\n●Personalised community \ndriven news & updates\nEntertainment-Led\n●Data-free access to fandom \nplatform\n●Perks: Early access to concerts, \nlive streams, and event tickets\n●Streaming app bundles\n●Share driven data rewards\n●Fandom Verified Badges\n●Action-led-rew",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 113,
+      "pageNumber": 113,
+      "thumbnail": "/slides/slide-113.png",
+      "extractedText": "ards: Gamified \nchallenges to trigger daily \nmicro-engagements\n●Personalised community \ndriven news & updates\nNeeds-Based Functional\n●Wearable & IoT integrated \ndata pack\n●Emergency / SOS support\n●Content control: e.g. adult \ncontent block\n●Bundles: Health, entertainment, \neducation & more\n●Action-led-rewards: Gamified \nchallenges to trigger daily \nmicro-engagements\n●AI Assistant\n●White-labelled cloud storage\n●Personalised news\nP",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 114,
+      "pageNumber": 114,
+      "thumbnail": "/slides/slide-114.png",
+      "extractedText": "ERSONA EXTENSIBILITY\n87\n\nPhase I\nScale first two brands in US\nTest tech, execution\nRaising $15m \nto hit $200m ARR\n10x\n500k Subs\n88\n= ~0.1% Market share \nNumbers\n\n500k subs\nx\n$35 ARPU\nx\n12 months\n=\n$200m ARR\n* ~1-8% market share in multiple countries \nwith current team\nPIT STOP #1\n\nRaising $15m to create a $200m ARR beachhead\nWe have achieved 10-50x \nof this multiple times before!*\n\n\nOFFICIAL APPENDIX SLIDES \nSTART HERE\n89",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 115,
+      "pageNumber": 115,
+      "thumbnail": "/slides/slide-115.png",
+      "extractedText": "ENDIX: Vision\n\n91\n\nLearning like Uber, but faster and borderless\nCity 1\nSF Bay Area\nPop. 4.6m\nPersona 1\n‘Cat Moms’\nPop. 7m\nCity 3\nMetro Seattle\nPop.4.2m\nPersona 2\n‘STEM Dads’\nPop.8m\nUBER ON STEROIDS\n\nUber’s city launches \ntargeted people congregating \nin different physical locations\nGather’s persona launches \ntarget people congregating \nin different digital spaces\nCity 4\nMetro Chicago\nPop. 9.0m",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 116,
+      "pageNumber": 116,
+      "thumbnail": "/slides/slide-116.png",
+      "extractedText": "m\n\n\n\nCity 2\nNew York City\nPop. 9.0m\nPersona 4\n‘Crypto Bros’\nPop. 15m\n\n\n\nCity 5\nMetro DC\nPop. 6.3m\n\n\nPersona 5\n‘NFL Super Fans’\nPop. 20m\n\n\nTIME\nCUSTOMERS\n\n92\n\nWe’re personalizing \ntelecom services \nwith Agentic AI\nLegacy Telcos\nCurrent Personalized Telcos\nOne unified segment10 segments\nAI Native Telco\npersona-focused brands\n100+\nLifetime↑    ARPU↑    CAC↓    Opex↓\n93",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 117,
+      "pageNumber": 117,
+      "thumbnail": "/slides/slide-117.png",
+      "extractedText": "a house of luxury brands...\nWine & AlcoholFashion & Accessories\nPerfume & \nCosmetics\nWatches & Jewelry\nDistribution \nSelective\nOther Activity\n...gather is a house of telco brands. \nBelief-Driven\n\nCause-DrivenLifestyle Identity\nNeeds-Based\nFunctional \nSegments\nHeritage-Rooted\nEntertainment-Led\nSOLUTION\n94",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 118,
+      "pageNumber": 118,
+      "thumbnail": "/slides/slide-118.png",
+      "extractedText": "r value layer, \nready for telco \nconnectivity of \nthe future\nFUTURE CONNECTIVITY\n95\n\n96\nAPPENDIX: Risks\n\n97\nWhy incumbents could \nnot do it\nAbsurdity of the telco industry - hundreds of custom IT systems and highly manual operations.\n\n98\n\n99\nAPPENDIX: Competition & \nMarket",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 119,
+      "pageNumber": 119,
+      "thumbnail": "/slides/slide-119.png",
+      "extractedText": "better economics and capabilities than any MVNO has ever had.\n\n101\nKey competitors and why \nwe are better\n\n102\nUS Market Overview -> \nsize, growth, market \nshare, latest delta, why \netc\ncommentary highlights that carriers are increasingly bundling \nmobile and home broadband services to defend against saturation \nin mobile, leveraging fixed broadband growth.\nImplication: Mobile carriers are now hybrid connectivity providers \nrathe",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 120,
+      "pageNumber": 120,
+      "thumbnail": "/slides/slide-120.png",
+      "extractedText": "r than pure mobile operators. Growth opportunities are more \nin adjacent connectivity (home broadband, IoT, enterprise) than \njust additional mobile phone lines.\n\n103\n\nGather’s personalization: Expands telco TAM\n$30B\nPlus Non-Telco Product TAM\n+\n-Additional products/features \ntailored for personas\n-Bundled into ARPU =  \n+$10-20/month per sub\n+ $10-20 / month\n$45B\nTelco Product TAM\n30-50 customer segments \nx 2-5 million subs each",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 121,
+      "pageNumber": 121,
+      "thumbnail": "/slides/slide-121.png",
+      "extractedText": "x $30 / month telco ARPU\n125 million subscribers\n$75B\nAgentic AI Telco TAM\n=\nMARKET SIZE\n104\n\n$400b\nin the US\n$1.9 trillion\nglobally\nEven modest success is creating unicorns...\nAcquired $1.4bnAcquired $2.3bnAcquired $1.2bnAcquired $1.4bn\n1% mkt share1.5% mkt share1.5% mkt share2.5% mkt share\nThe telco \nindustry is \nmassive\n105\n\n106\nAPPENDIX: Team\n\n107\nNo appendix slides yet\n\n108\nAPPENDIX: Tech & Product",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 122,
+      "pageNumber": 122,
+      "thumbnail": "/slides/slide-122.png",
+      "extractedText": "ck\n(3-4 slides)\n\n110\nTech roadmap\n\nDoes it work?\nWe’ve tested it.\n“I finally get \nunlimited data \nonly on weekends — \nwhen I actually \nneed it!”\n“Travel add-ons \nactivate only when \nI leave the country, \nno surprises.”\n“I get a package \nwith mobile + \npet insurance for \npeace of mind.”\n“I save money \nbecause my plan \nchanges automatically \nwhen my usage \ndrops.”\n“AI tools bundled \nwith my plan make \nmy small business \nrun smoothe",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 123,
+      "pageNumber": 123,
+      "thumbnail": "/slides/slide-123.png",
+      "extractedText": "r.”\n“My kids stream \nmusic safely \nwithout eating into \nmy plan.”\n“It feels like this \nplan was designed \njust for me.”\nHundreds of Identified \nPotential Customer Segments\nReady Pipeline of Most Lucrative \nand Responsive Segments\nUnique Value Prop\nTAM\nCPL Testing\nScale Testing\nPAGE 111\n\nJarvis optimizes product design with economics\nValue Prop Engine - How it works slide",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 124,
+      "pageNumber": 124,
+      "thumbnail": "/slides/slide-124.png",
+      "extractedText": "t\nVALUE PROP ENGINE\nVALUE PROP ENGINE\nPersona Brief\nMarket & Competition\nCustomer needs\nCompetitor pricing\nRegulatory change\nEconomics\nGM%\nCAC\nLTV/CAC\nTelco Products\nBusiness Intelligence\n\nHundreds of Telco Products\n●Ex. Fraud detection\n●Child safety\n●ID protection\n●Proximity discounts\n●Multi-device\n●Location\n●Virtual Assistant\n●etc...\nNon-Telco Products\nBusiness Intelligence",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 125,
+      "pageNumber": 125,
+      "thumbnail": "/slides/slide-125.png",
+      "extractedText": "treaming media\n●Brand integrations\n↓ ↓ ↓\n↓ ↓ ↓\nMarket & \nCompetition\nTelco \nProducts\nEconomics\nNon-Telco \nProducts\nOPTIMIZE\n112\n\nKey is to map right \nproducts to the \nright personas based \non personalization.\nTelco \nProduct \nAdd-ons\nSafety\nNumber Verification\n\n                     2023\n\n\nReal-time Fraud Detection\n\n                     2024\n\nLocation\nGeofencing - children\n\n                     2022\n\n\nProximity Offers",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 126,
+      "pageNumber": 126,
+      "thumbnail": "/slides/slide-126.png",
+      "extractedText": "2022\n\n\nCrypto\nBlockchain SIM\n\n                     2024\n\n\nCrypto Refills\n\n                     2023\n\nSpam\nScam Detection\n\n                     2025\n\n\nLine Blocking\n\n                     2022\n\nPrivacy\nIn-app Consent Boards\n\n                     2022\n\n\nLocation Hiding\n\n                     2024\n\nTravel\nGlobal eSIM\n\n                     2022\n\n\nApp-specific Roaming\n\n                     2024",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 127,
+      "pageNumber": 127,
+      "thumbnail": "/slides/slide-127.png",
+      "extractedText": "s\n\n                     2024\n\n\nFamily Plans\n\n                     2025\nEarn Rewards\nEarn Points Early Bills\n\n                     2021\n\n\nEarn Data for Referrals\n\n                     2021\n\nVirtual Assistant\nAgentic AI Butler\n\n\n                     2025\n\nVoicemail Assistant\n\n                     2025\n\nQoD/Data Slicing\n5G+ Gaming Slice\n\n                     2024\n\n\nEnhanced Video Calling 5G\n\n                     2024",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 128,
+      "pageNumber": 128,
+      "thumbnail": "/slides/slide-128.png",
+      "extractedText": "hatsapp Recharge Assistant\n\n                     2022\n\n\nAI-enhanced Parental Control\n\n                     2023\n\nVirtual Numbers\nAnonymous Number for OTP\n\n                     2025\n\n\nGlobal Virtual Numbers\n\n                     2025\n\nHundreds of telco \nadd-on products \nwithin these \ncategories.\n113",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 129,
+      "pageNumber": 129,
+      "thumbnail": "/slides/slide-129.png",
+      "extractedText": "elco & Non-Telco Products\nAgentic AI Infrastructure\nPersona Agent\nValue Prop Agent\nSurvey Agent\nMarketing Brief Agent\nBrand Analyzer Agent\nCreative Agent\nCampaign Perf Agent\nExperiment Agent\nCustomer Engage Agent\nBusiness KB Agent\nBusiness Policy Agent\nIncident Mgmt Agent\nRemediation Agent\nPrevention Agent\nDeep Research Agent\nCommunications Agent\nCustomer Insight Agent\nFinops Insight Agent\nGrowth Insight Agent\nReporting Agent\nSei",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 130,
+      "pageNumber": 130,
+      "thumbnail": "/slides/slide-130.png",
+      "extractedText": "smology Agent\nUnit Economics Engine\nRoot Cause Analyzer Agent\nAntenna Agent\nAgentic OrchestrationAgentic Observability & Evaluation\nBusiness Context ManagementBusiness Reasoning & Self-Learning\nFoundation LLMs\nMachine Learning Models & Ops\nCloud & Data Infrastructure\nNetwork SlicingSecuritySIM SwapTravelSafety\nPrivacy\nVet CareCryptoChatGPTEco-FarmIdentity\nOthers\nGather\nAI Telco Brain\nTraditional Telco Networks (ex. Owned by \nATT&",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 131,
+      "pageNumber": 131,
+      "thumbnail": "/slides/slide-131.png",
+      "extractedText": "T, Verizon, T-Mobile)\nGather tech stack integrates with \nMNO telcos\nGather tech stack powers \nportfolio of personalized telco \nbrands\nTraditional \nTelcos (MNOs)\nUS Telco \nCustomers\n\nGTM Engine\nCustomer Service Engine\nMission Control\nAI Browser\nTelco & Non-Telco Products\nAgentic AI Platform\nPersona Agent\nValue Prop Agent\nSurvey Agent\nMarketing Brief Agent\nBrand Analyzer Agent\nCreative Agent\nCampaign Perf Agent\nExperiment Agent\nCus",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 132,
+      "pageNumber": 132,
+      "thumbnail": "/slides/slide-132.png",
+      "extractedText": "tomer Engage Agent\nBusiness KB Agent\nBusiness Policy Agent\nIncident Mgmt Agent\nRemediation Agent\nPrevention Agent\nDeep Research Agent\nCommunications  Agent\nCustomer Insight Agent\nFinops Insight Agent\nGrowth Insight Agent\nReporting Agent\nSeismology Agent\nUnit Economics Engine\nRoot Cause Analyzer Agent\nAntenna Agent\nAgentic OrchestrationAgentic Observability & Evaluation\nBusiness Context Management\nBusiness Reasoning & Self-Learnin",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 133,
+      "pageNumber": 133,
+      "thumbnail": "/slides/slide-133.png",
+      "extractedText": "g\nFoundation LLMs\nMachine Learning Models & Ops\nCloud & Data Infrastructure\nNetwork SlicingSecuritySIM SwapTravel\nSafety\nPrivacy\nVet Care\nCryptoChatGPTEco-Farm\nIdentity\nOthers\nEco-System Integration\nSocial Media\nMedia Channels\nSearch Media\nChatGPT\nMVNEs\nConnectX\nOthers\nMNOs\nAT&T\nVerizon\nT-Mobile\n3rd Party\nPayment & Tax\nMCPs\nNon-Telco Partners\n115",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 134,
+      "pageNumber": 134,
+      "thumbnail": "/slides/slide-134.png",
+      "extractedText": "TACK\nBusiness Software 3.0\nBusiness Super Agent\nBusiness \nAgents\nBusiness \nAgents\nBusiness \nAgents\nBusiness \nAgents\nLLMs\nGather “Cursor”\nfor Business\nGather AI Browser\nfor Business\nCxO\nEmp\nBusiness Context & Memory\nBusiness Policy & Guardrail\nSelf-Learning & Coding\nObservability & Eval\nBusiness Antenna\nAGENTIC PROCESSES\nSYSTEM ARCHITECTURE\n116",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 135,
+      "pageNumber": 135,
+      "thumbnail": "/slides/slide-135.png",
+      "extractedText": "s-agent collaboration\n●Expand telco & non-telco product \ncapabilities, MNO integrations\n●Business Browser interface for staff \nand agents, system learns\n●House of 10+ telco brands in US\nOutcome: Multi-domain agentic brain \ncapable of designing and managing \ndiverse product ecosystems.\nGather AI Telco Brain: Future Roadmap",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 136,
+      "pageNumber": 136,
+      "thumbnail": "/slides/slide-136.png",
+      "extractedText": "Telco Brain\n●Initial telco & non-telco product \ncapabilities\n●Successful integration with telco \nMNO, pilot w/ additional MNOs\n●Launch of first three brands\nOutcome: Agentic reasoning proven \nacross core telco functions, launched \nand acquiring customers.\nPhase II\nAgentic Expansion\nPhase III\nGlobal, Cognitive Autonomy \nFocus: Global brand portfolio, cognitive \nautonomy\nKey milestones:\n●AI management of network \nintelligence w/ g",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 137,
+      "pageNumber": 137,
+      "thumbnail": "/slides/slide-137.png",
+      "extractedText": "lobal MNOs\n●Fully autonomous monitoring, \noptimization, and fault resolution\n●Portfolio of MNO integrations\n●100+ telco brands globally\nOutcome: Human expertise captured \nand scaled; a self-improving telco \nbrain evolved from agentic assistance \nto full cognitive automation\nTECHNOLOGY ROADMAP\n117\n\nCreating an agentic talent “dream team”",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 138,
+      "pageNumber": 138,
+      "thumbnail": "/slides/slide-138.png",
+      "extractedText": "replicates a talent dream team\nGTM Engine\nCustomer Service Engine\nMission Control\nIn-House AI Browser\nTelco & Non-Telco Products\nAgentic AI Infrastructure\nPersona Agent\nValue Prop Agent\nSurvey Agent\nMarketing Brief Agent\nBrand Analyzer Agent\nCreative Agent\nCampaign Perf Agent\nExperiment Agent\nCustomer Engage Agent\nBusiness KB Agent\nBusiness Policy Agent\nIncident Mgmt Agent\nRemediation Agent\nPrevention Agent\nDeep Research Agent\nCo",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 139,
+      "pageNumber": 139,
+      "thumbnail": "/slides/slide-139.png",
+      "extractedText": "mmunications Agent\nCustomer Insight Agent\nFinops Insight Agent\nGrowth Insight Agent\nReporting Agent\nSeismology Agent\nUnit Economics Engine\nRoot Cause Analyzer Agent\nAntenna Agent\nAgentic OrchestrationAgentic Observability & Evaluation\nBusiness Context ManagementBusiness Reasoning & Self-Learning\nFoundation LLMs\nMachine Learning Models & Ops\nCloud & Data Infrastructure\nNetwork SlicingSecuritySIM SwapTravelSafety\nPrivacy\nVet CareCr",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 140,
+      "pageNumber": 140,
+      "thumbnail": "/slides/slide-140.png",
+      "extractedText": "yptoChatGPTEco-FarmIdentity\nOthers\n\nAI Telco Brain\nTelco\nPersonas \nExplorer\nCustomer \nLifecycle\nManager\nProduct / \nValue Prop \nManager\nGTM & \nGrowth\nManager\nUnit \nEconomics\nChampion \nCustomer \nService & AI \nTelco BOSS\n“AI DON DRAPER”\n“AI JOHN LEGERE”\n“AI MARTHA STEWART”\n“AI STEVE JOBS”\n“AI HOWARD SCHULTZ”\n“AI TOM KELLEY (IDEO)”\nSOLUTION\n118",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 141,
+      "pageNumber": 141,
+      "thumbnail": "/slides/slide-141.png",
+      "extractedText": "op Engine (VPE)\nGTM Engine (GTME)\n2 Service\nSOLUTION:\nMission Control (MC)\nCustomer Support Agents\n3 Product\nSOLUTION:\nReusable Foundation & \nLifestyle Product Stacks\nRemaining Personalization \nNeeds for Each\n119\n\nProduct: Reusable Foundation & \nLifestyle Stack for Different Personas\nPERSONA EXTENSIBILITY\nLifestyle\nPick & choose components / features based on segments & their lifestyle\nFoundation\nUniversal for all segments\nPerson",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 142,
+      "pageNumber": 142,
+      "thumbnail": "/slides/slide-142.png",
+      "extractedText": "alisation\nComponents / features to provide emotional \ndifferentiator & make it feel personal\nWe have ~2 levels of \nthe stack automated\n100% Automated\n\n40% Automated\n\n60% Automated\n\n120\n\n121\n\n122\nQuality, value, \nconvenience\n\n123\nSlide on Meow Mobile\n\n124\nSlide on Meow Mobile\n\n125\nWhat are the next 10 \npersonas?\n\n126\nWhat are examples of \nhow personas will \nbenefit?",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 143,
+      "pageNumber": 143,
+      "thumbnail": "/slides/slide-143.png",
+      "extractedText": "y living alone\nElite crypto traders\nFree 24/7 vetcare + \npet IoT location tracking\nHealth band IoT w/ \nfall/heart attack alerts \n+ fraud call protection\n\nSIM Swap/ID protection \n+ encryption & location \nmasking + crypto wallet \nintegration\n\n\nPersonalization makes life better for our customers\nConstantly worried about \npet’s health and vetcare \ncost",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 144,
+      "pageNumber": 144,
+      "thumbnail": "/slides/slide-144.png",
+      "extractedText": "ked by ID theft and \ncrypto thieves, worried \nabout online tracking\n127\n\nBEFORE GATHERAFTER GATHER\nCat-owning women\nElderly living alone\nCrypto trader\nData, unlimited call & text plus...\n●Pet IoT collar with geofencing safety \nalerts\n●24/7 vetcare & pet insurance\n●Pet care AI assistant\nData, unlimited call & text plus...\n●SPAM & Fraud detection\n●Health bracelet integration\n●Fall & heart attack alerts\n●Access AI via call and text",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 145,
+      "pageNumber": 145,
+      "thumbnail": "/slides/slide-145.png",
+      "extractedText": "Data, unlimited call & text plus...\n●SIM Swap Protection\n●Location Masking\n●ID Theft Protection\n●Integrated 2FA crypto wallets\n●Call & text encryptaion\n\nTelco AI brain sits between customers and telco networks \n●No telco service differentiation\n●Concerned about pet safety\n●Worried about pet health\n●Surprise high vetcare bills",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 146,
+      "pageNumber": 146,
+      "thumbnail": "/slides/slide-146.png",
+      "extractedText": "dated by AI usage\n\n●No telco service differentiation\n●Attacked by fraudsters\n●Concerned about online tracking\n●Worried about wallet security\n128\n\nCrypto bros\nSeniors living alone\nCore telco services plus persona customizations:\nAI-integrated 24/7 vetcare + \npet IoT location & health \ntracking\nHealth band IoT +\nfall/heart attack alerts + \nfraud call protection",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 147,
+      "pageNumber": 147,
+      "thumbnail": "/slides/slide-147.png",
+      "extractedText": "et enhanced security\n\n\nBEFORE \nAFTER\nCat-moms\n129\nOnly basic telco\nAI-POWERED CUSTOMIZATION\nAI-powered telco services solve real problems \n\n130\nAPPENDIX: Financials & \nProjections\n\n131\nFunding needs - why that \nmuch?\n\n132\nUnit Economics (including \nour own LTV/CAC)\n\n133\nFinancial Projections\n\n134\nHow do add ons impact \nmargins?",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 148,
+      "pageNumber": 148,
+      "thumbnail": "/slides/slide-148.png",
+      "extractedText": "& Data \nInfrastructure\n8%\nGeneral & \nAdministrative\n9%\nLegal & Compliance\n7%\nEnterprise Applications\n& Security\nExpanding our \nAI Telco Brain\n\nMarketing spend \ntightly adjustable \nbased on CPL\n\nAchieve $90 million ARR\nUSE OF FUNDS\n135\n\n136\nAPPENDIX: Numbers \nDouble-Click\n\n137\nNPS double click\n\n138\nReturns double click\n\n139\nLTV/CAC double click",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 149,
+      "pageNumber": 149,
+      "thumbnail": "/slides/slide-149.png",
+      "extractedText": "WER churn \npersonalized service, \nproduct bundling\n(LTV/CAC 2-3x for traditional \nvs. 4-6x for personalized telcos)\nLOWER CAC\npersonalized marketing \n& product offers\nLTV↑ \nCAC↓\nOPPORTUNITY\n140\n\n8-12x\n\n Economics superior to most AI \ncompanies\nLTV\nCAC\n=\nUNIT ECONOMICS\n\nARPU 30-50% higher\n\nChurn\nlower*\n\nOpex lower by 80%\nPlus...\nBreakeven @ 10k subs\nPayback per sub: 4-5 months\n\nLower CAC*\n\n* in line with personalized telcos\n\n141",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 150,
+      "pageNumber": 150,
+      "thumbnail": "/slides/slide-150.png",
+      "extractedText": "142\nAPPENDIX: Other\n\n143\nIn this an AI bubble?\n\n144\nWe have de-risked launch\n\nNext 5 Personas\nPERSONA EXTENSIBILITY\nSize\nCompetition\nReadiness\nXXm\nXXm\nNoneLow\nXXmXXmXXm\nNoneNoneLow\nProduct\nGTM\nService\nMeow MobilePagerOffsetCuriousHODL Bros\n1/2\n1/2\n1/2\n—\n—\n—\n145\n\nHowever, loss in customer lifetime value \nis even worse\nCUSTOMER PROBLEM SOLVER: PROBLEM STATEMENT",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 151,
+      "pageNumber": 151,
+      "thumbnail": "/slides/slide-151.png",
+      "extractedText": "ar base)\nSimple Cases\nComplex Cases\n2-3         →\n3-5%         →\n~3 months     →\n$120\n4-6         →\n15-20%    →\n~1 year                 →\n$480\nMore time and \neffort required \nfrom customers\nCustomers \nmore frustrated; \nresolution lower\n+ Add.  losses from \nnegative word of mouth \nand social media\nLTV loss\n@ $40 ARPU\n146\n\n75% of Customer Service costs \nare due to complex cases\nCUSTOMER PROBLEM SOLVER: PROBLEM STATEMENT",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 152,
+      "pageNumber": 152,
+      "thumbnail": "/slides/slide-152.png",
+      "extractedText": "ime       XCost / minute        =Cost / case        XVolume        =\nof cases\nSimple Cases\nComplex Cases\n5 mins       X\n$1 / min    =\n$5                  X\n90%      =\n30 mins   X$5 / min   =\n\n$150           X\n\n10%       =\nLonger comms; \ndelays from routing\nSupervisor \nand staff from \nmultiple functions\nCost per\n100 cases\n$450\n$1,500\n~25%\n~75%\n147\n\nCustom \nProduct\nTHE CHALLENGE\nDedicated\nADD-ONS",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 153,
+      "pageNumber": 153,
+      "thumbnail": "/slides/slide-153.png",
+      "extractedText": "RETENTION\nDedicated\nHR/Operations\nCustom\nBranding\nDedicated \nCustomer Service\n\nDedicated\nGTM\nHigh Cost↑Low TAM↓\n\n\nBut \npersonalization \nrequires \ndedicated\nresources\n148\n\nTHE CHALLENGE\nPersona 5\nPersona 10\nPersona 50\nPersona 1\n...and is \nimpossible \nto scale\nComplexity↑\n149",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 154,
+      "pageNumber": 154,
+      "thumbnail": "/slides/slide-154.png",
+      "extractedText": "to launch\nPARTNERSHIPS\n\n150\n\nPersonalization = \nHigher LTV/CAC \nAutomation = \nLow Opex\ngather AI telco brain powers \ndata & economics flywheel \nData and $$ \nFlywheel\nPersonalization\n in CX & Products\nHigher CAC\nLower Churn\nHigher ARPU\nHigher \nLTV / CAC\nAgentic Processes &\nWorkflows\nLower manpower\nLower G&A\nLower IT capex\nLower \nfixed costs\n151",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 155,
+      "pageNumber": 155,
+      "thumbnail": "/slides/slide-155.png",
+      "extractedText": "s \ndata & economics flywheel \nData and $$ \nFlywheel\nPersonalization\n in CX \n& Products\nHigher CAC\nLower Churn\nHigher ARPU\nHigher \nLTV / CAC\nAgentic \nProcesses &\nWorkflows\nLower manpower\nLower G&A\nLower IT capex\nLower \nfixed costs\n152\n\nGrowth Flywheel\nGrowth \n(Product led)\nMore User\nData\nHigher Automation\nLower Op Costs\nMore Value \nto Users\nMore \nBargaining \nLeverage\nMore / Better\n3rd Party \nProduct Deals\nMore Value\nto Users",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 156,
+      "pageNumber": 156,
+      "thumbnail": "/slides/slide-156.png",
+      "extractedText": "live and generating traction\n+40% ARPU\n1/8th industry CAC\n\n10,000\nsign ups!\nTHE RESULTS\n154\n\nCost of \nexperimenting\nSpeed of \nexperimenting \nIterative ‘Fake Door Tests’ remove \ncommercial risk\n↓\n↑\n155\nAssured break-even before launching!\nGTM ENGINE\nMarketing Message &\nCreatives Optimization\nFDT Execution &\nPeformance Analysis\nCompetition\nAnalysis\nBrand & Value Prop\nOptimization\n2 Months   1 HOUR\n2 Months  < 1 DAY\n1 Month   1 HOU",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 157,
+      "pageNumber": 157,
+      "thumbnail": "/slides/slide-157.png",
+      "extractedText": "R\n1 Month   1 HOUR\nAUTOMATED FDT ITERATIVE LEARNING\n\nCost of \nexperimenting\nSpeed of \nexperimenting \nIterative ‘Fake Door Tests’ remove \ncommercial risk\n↓\n↑\nAssured break-even before launching!\nGTM ENGINE\nMarketing Message &\nCreatives Optimization\nFDT Execution &\nPeformance Analysis\nCompetition\nAnalysis\nBrand & Value Prop\nOptimization\n2 Months   1 HOUR\n2 Months  < 1 DAY\n1 Month   1 HOUR\n1 Month   1 HOUR\nAUTOMATED FDT ITERATIVE LE",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 158,
+      "pageNumber": 158,
+      "thumbnail": "/slides/slide-158.png",
+      "extractedText": "ARNING\n\nCost of \nexperimenting\nSpeed of \nexperimenting \nIterative ‘Fake Door Tests’ remove \ncommercial risk\n↓\n↑\n157\nCheap, fast FDTs = Assured break-even before launching!\nGTM ENGINE\nAUTOMATED, ITERATIVE FDT LEARNING\nBrand & Value Prop Mgr\nPersona Agent\nValue Prop Agent\nBrand Analyzer Agent\nMarketing Brief Agent\nSurvey Agent\nCreative Agent\nCampaign Perf Agent\nExperiment Agent\nGTM Manager\nGrowth Manager\nMarketing &\nCreatives Optim",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 159,
+      "pageNumber": 159,
+      "thumbnail": "/slides/slide-159.png",
+      "extractedText": "ization\nFDT Execution\nFDT Performance\nAnalysis\nBrand & Value Prop\nOptimization\n2 Months   < 1 HOUR\n2 Months  < 1 DAY\n1 Month   < 1 HOUR\n1 Month   < 1 HOUR\nGather GTM Tech Stack\n\nCost of \nexperimenting\nSpeed of \nexperimenting \nIterative ‘Fake Door Tests’ remove \ncommercial risk\n↓\n↑\n158\nCheap, fast FDT optimization = Assured break-even before launching!\nGTM ENGINE\nBrand & Value Prop Mgr\nPersona Agent\nValue Prop Agent\nBrand Analyzer",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 160,
+      "pageNumber": 160,
+      "thumbnail": "/slides/slide-160.png",
+      "extractedText": "Agent\nMarketing Brief Agent\nSurvey Agent\nCreative Agent\nCampaign Perf Agent\nExperiment Agent\nGTM Manager\nGrowth Manager\nMarketing &\nCreatives \nOptimization\nFDT Execution\nFDT Performance\nAnalysis\nBrand & \nValue Prop\nOptimization\n2 Months   < 1 HOUR\n2 Months  < 1 DAY\n1 Month   < 1 HOUR\n1 Month   < 1 HOUR\nGather GTM Tech Stack",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 161,
+      "pageNumber": 161,
+      "thumbnail": "/slides/slide-161.png",
+      "extractedText": "isk\n↓\n↑\n159\nCheap, fast FDT optimization = Know market response before launching!\nGTM ENGINE\nMarketing &\nCreatives \nOptimization\nFDT Execution\nFDT Performance\nAnalysis\nBrand & \nValue Prop\nOptimization\n2 Months   < 1 HOUR\n2 Months  < 1 DAY\n1 Month   < 1 HOUR\n1 Month   < 1 HOUR\nIterate FDT learnings every\n1 Day\n=\n\nOFFICIAL APPENDIX SLIDES \nEND HERE\n160\n\nBEGINNING OF OLDER \nVERSION OF PITCH DECK TO \nSEND DESIGNERS (SUNDAY)\n161",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 162,
+      "pageNumber": 162,
+      "thumbnail": "/slides/slide-162.png",
+      "extractedText": "o + AI Dream Team\nAbhishek Gupta\nFounder & CEO\nFounded telco unicorn Circles\n$2.5b pre-IPO\nScaled to 15 countries\n\nCircles investors\nAlex Cheng\nCTO\n\nTEAM\nJasmin Young\nAI Ops & \nObservability\nDelbert Ty\nHead of Growth \nPlatform\nTBA\nUS Telco Product\nLead\nGuang Yang\nAI Systems\nLead\nWaqas Rasul\nTelco Platform \nLead\nVirender Verma\nCustomer Experience \nProduct Lead\nWade Oosterman\nEx- Vice Chairman, Bell \nCanada\nClaire Cui\nFellow, Googl",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 163,
+      "pageNumber": 163,
+      "thumbnail": "/slides/slide-163.png",
+      "extractedText": "e \nDeepmind\nGlenn Lurie\nEx-CEO, AT&T Mobility\nCTO, Baidu Search; Scaled $10bn ad revenue \nCTO, VIP Kid; Asia’s largest edtech\n\nAdvisors (Gather)\n162\n\nWhat would it take to create a \ndominant global telco?\n163\nAMBITION",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 164,
+      "pageNumber": 164,
+      "thumbnail": "/slides/slide-164.png",
+      "extractedText": "m low returns\n6-8%\n29\n43\n48\nNetflix\nStreamin\ng Media\nApple\n48\nNike\nNPS\nSource: Comparably, Quantrics\n\nGather personalizes telcos at 1/100th the cost\nBrand & Value Prop Mgr\nCustomer Service Comms\nPersona Insights\ngather AI Telco Brain Stack\nTelco & Non-Telco Products\nAgentic AI Infrastructure\nPersona Agent\nValue Prop Agent\nBrand Analyzer Agent\nMarketing Brief Agent\nSurvey Agent\nCreative Agent\nCampaign Perf Agent\nExperiment Agent\nC",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 165,
+      "pageNumber": 165,
+      "thumbnail": "/slides/slide-165.png",
+      "extractedText": "ustomer Engage Agent\nBusiness KB Agent\nBusiness Policy Agent\nIncident Mgmt Agent\nRemediation Agent\nPrevention Agent\nDeep Research Agent\nCommunications Agent\nCustomer Insight Agent\nFinops Insight Agent\nGrowth Insight Agent\nReporting Agent\nSeismology Agent\nUnit Economics Engine\nRoot Cause Analyzer Agent\nAntenna Agent\nAgentic OrchestrationAgentic Observability & Evaluation\nBusiness Context ManagementBusiness Reasoning & Self-Learnin",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 166,
+      "pageNumber": 166,
+      "thumbnail": "/slides/slide-166.png",
+      "extractedText": "g\nFoundation LLMs\nMachine Learning Models & Ops\nCloud & Data Infrastructure\nNetwork SlicingSecuritySIM SwapTravelSafety\nPrivacy\nVet CareCryptoChatGPTEco-FarmIdentity\nOthers\nPersonalizationAutomation\nGTM Manager\nGrowth Manager\nCS - Incident Manager\nMission Control \nAutomation\nCustomer Service & \nIncident Management\nOperations & HR\nFinance & \nUnit Economics\nAI Infrastructure\nPersonalization",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 167,
+      "pageNumber": 167,
+      "thumbnail": "/slides/slide-167.png",
+      "extractedText": "sona Insights\nDedicated Branding and \nGTM\nPersona specific CX\nSOLUTION\n\nOur first persona\n10k sign ups in 10 days\n1/5th industry CAC\n90% lower opex\n50% higher ARPU\nBreakeven\nsubs\n10x better offering and economics\nLTV \nCAC\n=\n10x\n\n< 20k\n166\nSUPERIOR OUTCOMES\nvs. traditional telcos",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 168,
+      "pageNumber": 168,
+      "thumbnail": "/slides/slide-168.png",
+      "extractedText": "l/heart attack alerts + \nfraud call protection\n\nSIM Swap/ID protection + \nencryption & location masking + \ncrypto wallet integration\n\n\nBEFORE \nAFTER\nCat-moms\nPersona-focused telcos solve real problems \n167\nINITIAL WEDGE\nOnly basic telco",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 169,
+      "pageNumber": 169,
+      "thumbnail": "/slides/slide-169.png",
+      "extractedText": "nalysis\nBrand & \nValue Prop\nOptimization\n2 Months   < 1 HOUR\n2 Months  < 1 DAY\n1 Month   < 1 HOUR\n1 Month   < 1 HOUR\nPotential Customer Segments\nReady Pipeline of Most Lucrative \nand Responsive Segments\nTest Messaging\nTest Value Prop\nTest Channels\nScalable CPL?\nAssured break-even pre launch!\nBrand & Value Prop Mgr\nPersona Agent\nValue Prop Agent\nBrand Analyzer Agent\nMarketing Brief Agent\nSurvey Agent\nCreative Agent\nCampaign Perf A",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 170,
+      "pageNumber": 170,
+      "thumbnail": "/slides/slide-170.png",
+      "extractedText": "gent\nExperiment Agent\nGTM Manager\nGrowth Manager\nGather GTM Tech Stack\n\n$0 upfront capital outlay\n\nNegative working capital\n\nUnlimited room to grow\nRisk-free access to underlying infra \nExclusive deal with AT&T\nRevenue share agreement\n\nFull access to 5G\n\nNationwide\n169\nNETWORK ACCESS",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 171,
+      "pageNumber": 171,
+      "thumbnail": "/slides/slide-171.png",
+      "extractedText": "PIT STOP #1\n\n170\n500k subs = ~0.1% \nMarket share \n\nWe have Achieved \n10-50x of this \nmultiple times \nbefore!*\n\nNumbers\n\n500k\nx\n$35 * 12m\n=\n200m ARR\n* ~1-8% market share in multiple countries with current team\n\nOpportunity to create the world’s largest telco\nPhase I\nScale first two brands in US\nTest tech, execution \nPhase II\nScale past 1% in US market\nTest multi-brand scaling\nPhase III\nInternational Expansion\nTest international e",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 172,
+      "pageNumber": 172,
+      "thumbnail": "/slides/slide-172.png",
+      "extractedText": "xpansion\nPhase IV\nGlobal AI Telco\nScale multiple countries / telco buyouts\n500k Subs\n$200m ARR\n5m Subs\n$2b ARR\n50m Subs\n$10-20b ARR\n500m Subs\n$100b+ ARR\nVISION\n\n171\n\nGather AI personalizes telcos at 1/10th the cost\nBrand & Value Prop Mgr\nCustomer Service Comms\nPersona Insights\nGather AI Telco Brain Stack\nTelco & Non-Telco Products\nAgentic AI Infrastructure\nPersona Agent\nValue Prop Agent\nBrand Analyzer Agent\nMarketing Brief Agent",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 173,
+      "pageNumber": 173,
+      "thumbnail": "/slides/slide-173.png",
+      "extractedText": "Survey Agent\nCreative Agent\nCampaign Perf Agent\nExperiment Agent\nCustomer Engagement Agent\nBusiness KB Agent\nBusiness Policy Agent\nIncident Mgmt Agent\nRemediation Agent\nPrevention Agent\nDeep Research Agent\nCommunications Agent\nCustomer Insight Agent\nFinops Insight Agent\nGrowth Insight Agent\nReporting Agent\nSeismology Agent\nUnit Economics Engine\nRoot Cause Analyzer Agent\nAntenna Agent\nAgentic OrchestrationAgentic Observability & E",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 174,
+      "pageNumber": 174,
+      "thumbnail": "/slides/slide-174.png",
+      "extractedText": "valuation\nBusiness Context ManagementBusiness Reasoning & Self-Learning\nFoundation LLMs\nMachine Learning Models & Ops\nCloud & Data Infrastructure\nNetwork SlicingSecuritySIM SwapTravelSafety\nPrivacy\nVet CareCryptoChatGPTEco-FarmIdentity\nOthers\nPersonalizationAutomation\nGTM Manager\nGrowth Manager\nCS - Incident Manager\nMission Control \nAutomation\nCustomer Service & \nIncident Management\nOperations \n& HR\nFinance & \nUnit Economics\nAI I",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 175,
+      "pageNumber": 175,
+      "thumbnail": "/slides/slide-175.png",
+      "extractedText": "nfrastructure\nPersonalization\n\n\nICP Discovery & \nUnderstanding\nDedicated\nBranding and GTM\nICP-Specific \nValue Prop & CX\n172\nSOLUTION\nDedicated \nCustomer Service\n\n173\n\nOFFICIAL APPENDIX SLIDES \nEND HERE\n174\n\nPersona Extensibility: Targeting personas with similar:\n1.Go To Market\n\nSolution:\n\n●Value Prop Engine \n(VPE)\n\n●GTM Engine \n(GTME)\n\n\n2. Service\n\nSolution: \n\n●Mission Control \n(MC)\n\n●Customer Support \nAgents\n3. Product",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 176,
+      "pageNumber": 176,
+      "thumbnail": "/slides/slide-176.png",
+      "extractedText": ": \n\n●Reusable \nFoundation & \nLifestyle Product \nStacks\n\n●Remaining \nPersonalization \nNeeds for Each\nPERSONA EXTENSIBILITY\nAI AutomatedAI Automated\n50% \nAutomated\n175\n\nNext 5 Personas\n\nPERSONA EXTENSIBILITY\nSize\nCompetition\nReadiness\nProduct\nGTM\nService\nMeow \nMobile\nPagerOffsetCurious\nHODL\nBros\nXXmXXmXXmXXmXXm\nNoneLowNoneNoneLow\n1/2\n1/2\n1/2\nX\nX\nX\n176",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 177,
+      "pageNumber": 177,
+      "thumbnail": "/slides/slide-177.png",
+      "extractedText": "assion\nLow Monetisation\nLow Passion\nBelief-Driven Identity\n(e.g. Evangelical Christians, \nJewish Americans)\nCause-Led Tribes\n(e.g. Environmental Advocates)\nFandom Economies\n(e.g. BTS Army, Swifties)\nCulturally Rooted\n(e.g. Mexican American)\nIdentity-First\n(e.g. LGBTQ+, Women's Rights)\nAdvocacy-Driven\n(e.g. Gun Owners, LGBTQ+ \nRights Advocates)\nLifestyle-as-Identity\n(e.g. Dog Owners, Cat Owners)\nLife Stage Needs\n(e.g. Seniors Grou",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 178,
+      "pageNumber": 178,
+      "thumbnail": "/slides/slide-178.png",
+      "extractedText": "p)\nEmpower Workforce\n(e.g. Gig Workers)\nAspirational Lifestyle\n(e.g. Digital Nomads)\n177\n\nValidating product & brand extensibility to select personas for targeting\nExtensibility (Product & Brand)\nD\nModular \nProduct Stack\n(Product \nExtensibility)\ni\nBrand A",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 179,
+      "pageNumber": 179,
+      "thumbnail": "/slides/slide-179.png",
+      "extractedText": "sation & \nPartnership Potential\nC\nFilter segments based on \nthese 3 criterias\nPERSONA EXTENSIBILITY\n178\n\nCost of \nexperimenting\nSpeed of \nexperimenting \n↓↑\n179\nMarketing &\nCreatives \nOptimization\nFDT Execution\nFDT Performance\nAnalysis\nBrand & \nValue Prop\nOptimization\n2 Months   < 1 HOUR\n2 Months  < 1 DAY\n1 Month   < 1 HOUR\n1 Month   < 1 HOUR\n100s of ICPs & Value Propositions\nReal-time pipeline of validated ICPs\n& Value Props\nTest",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 180,
+      "pageNumber": 180,
+      "thumbnail": "/slides/slide-180.png",
+      "extractedText": "Messaging\nTest Value Props\nTest Channels\nScalable CPL?\nBrand & Value Prop Mgr\nPersona Agent\nValue Prop Agent\nBrand Analyzer Agent\nMarketing Brief Agent\nSurvey Agent\nCreative Agent\nCampaign Perf Agent\nExperiment Agent\nGTM Manager\nGrowth Manager\nGather GTM Tech Stack\nGTM ENGINE\nRapid testing of demand pre-launch \nremoves commercial risk\n\n180\n100s of ICPs\nMillions of possibilities",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 181,
+      "pageNumber": 181,
+      "thumbnail": "/slides/slide-181.png",
+      "extractedText": "able CPL?\nGTM ENGINE\nHelps to figure out which \nICPs x Value Propositions \nare going to be viable\n100s\n100s\n100s\n100s\nx\nx\nx\nGather derisks GTM economics pre-launch...\n\nCost of \nexperimenting\nSpeed of \nexperimenting \n↓\n↑\n181\nMarketing &\nCreatives \nOptimization\nFDT Execution\nFDT Performance\nAnalysis\nBrand & \nValue Prop\nOptimization\n2 Months   < 1 HOUR\n2 Months  < 1 DAY\n1 Month   < 1 HOUR\n1 Month   < 1 HOUR\nBrand & Value Prop Mgr\nPe",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 182,
+      "pageNumber": 182,
+      "thumbnail": "/slides/slide-182.png",
+      "extractedText": "rsona Agent\nValue Prop Agent\nBrand Analyzer Agent\nMarketing Brief Agent\nSurvey Agent\nCreative Agent\nCampaign Perf Agent\nExperiment Agent\nGTM Manager\nGrowth Manager\nGather GTM Tech Stack\nGTM ENGINE\n... and surfaces hidden demand through \ncheap and rapid iteration\n\nBEFORE GATHERAFTER GATHER\nCat-owning women\nFree 24/7 vetcare\n \nPet IoT location tracking \n& heath monitor",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 183,
+      "pageNumber": 183,
+      "thumbnail": "/slides/slide-183.png",
+      "extractedText": "life better for cat moms\nConstantly worried \nabout pet’s health\n\nHurt by surprise vetcare \nbills\n\nTelco is just a \nburdensome cost\n\n182\n\nBEFORE GATHERAFTER GATHER\nHealth band IoT with \nfall & heart attack \nalerts\n\nFraud call protection\n\nTelco provides peace \nof mind & safety\nGather makes life better for single elderly\nAbused by spam and \nfraud callers\n\nWorried about sudden \nhealth emergencies\n\nTelco is just a \nburdensome cost",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 184,
+      "pageNumber": 184,
+      "thumbnail": "/slides/slide-184.png",
+      "extractedText": "derly living alone\n183\n\nBEFORE GATHERAFTER GATHER\nSIM Swap/ID protection\n\nData/calls encryption & \nlocation masking\n\nCrypto wallet/mobile \npayments integration\n\nTelco provides peace of \nmind and security\n\n\n\n\nGather makes life better for crypto bros\nAttacked by ID theft and \ncrypto thieves\n\nWorried about online \ntracking\n\nWorried about wallet \nhacking & safety\n\nTelco just a monthly cost\nElite crypto trader\n184",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 185,
+      "pageNumber": 185,
+      "thumbnail": "/slides/slide-185.png",
+      "extractedText": "ndustry with a broken tech stack\nPROBLEM\n185\nCustomers\nHundreds of antiquated \nsoftware systems\n\n50,000 - 150,000 \nlegacy staff\n\nImpossible to rip out old \nsystems\nWHY?\n●Tech built in 1980-90s\n●Multiple redundent stacks \nfrom past M&A\n\n●Risk of services crashing for \nmillions of customers\n●Regulator pressure\nPROBLEM\n\nTelecom is a $2tn industry with a broken tech stack\nPROBLEM\n186\nHundreds of antiquated \nsoftware systems",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 186,
+      "pageNumber": 186,
+      "thumbnail": "/slides/slide-186.png",
+      "extractedText": "150,000 \nlegacy staff\n\nImpossible to rip out old \nsystems\nCustomers\nWHY?\n●Tech built in 1980-90s\n●Multiple redundent stacks \nfrom past M&A\n\n●Risk of services crashing for \nmillions of customers\n●Regulator pressure\nPROBLEM\n●Legacy systems highly \nlaborious\n●Many functions were never \nsolved by software\n\nImpossible for trad telcos to develop agentic systems\nPROBLEM\n187\nHundreds of antiquated \nsoftware systems",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 187,
+      "pageNumber": 187,
+      "thumbnail": "/slides/slide-187.png",
+      "extractedText": "gacy staff\n\nImpossible to rip out old \nsystems\nCustomers\nWHY?\n●Tech built in 1980-90s\n●Multiple redundent stacks \nfrom past M&A\n\n●Risk of services crashing for \nmillions of customers\n●Regulator pressure\nPROBLEM\n●Legacy systems highly \nlaborious\n●Many functions were never \nsolved by software",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 188,
+      "pageNumber": 188,
+      "thumbnail": "/slides/slide-188.png",
+      "extractedText": "ence drives innovation and cost efficiency”, Feb 2025 \n\n189\nTelco is broken: too many systems, integration wastage\nAPPENDIX - PROBLEM\nSource: Totogi \nhttps://totogi.com/blog/your-bss-modernization-doesnt-need-to-be-a-five-year-nightmare/?utm_source=chatgpt.com\nOperators typically struggle with hundreds of BSS/OSS \napplications – 4,000+ across global operations in \nVodafone’s case – each needing to talk to each other \nsomehow. Swa",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 189,
+      "pageNumber": 189,
+      "thumbnail": "/slides/slide-189.png",
+      "extractedText": "pping or upgrading even one of them is a \nmodernization hell by design.\nTelcos can spend up to 80% of IT budgets on integrating \nand customizing legacy B/OSS systems\nSource: Deloitte \nhttps://www.deloitte.com/us/en/insights/industry/technology/technology-media-and-telecom-predictions/2025/tmt-\npredictions-ai-chips-autonomous-ai-agents-and-more.html?utm_source=chatgpt.com",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 190,
+      "pageNumber": 190,
+      "thumbnail": "/slides/slide-190.png",
+      "extractedText": "M\nProof of ATT still using mainframe \nhttps://www.datacenterdynamics.com/en/news/ibm-avoids-16bn-payment-to-bmc-over-att-mainframe-court-case/?utm_source=chat\ngpt.com\n\nLegacy mainframe systems remain the backbone of many telecommunications (telco) \noperators, despite rapid technological evolution. These systems, combining proprietary and \nvendor-developed applications, remain critical for handling bulk data processing and \nlarge-",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 191,
+      "pageNumber": 191,
+      "thumbnail": "/slides/slide-191.png",
+      "extractedText": "scale transactions. These systems typically handle critical Business Support Systems \n(BSS) and Operational Support Systems (OSS) workloads, such as the highly transactional \nprocesses of rating, charging, and billing.\n\nAWS comments\nhttps://aws.amazon.com/blogs/industries/aws-mainframe-modernization-transforming-telco-from-legacy-constraints-to-digital-innova\ntion/?utm_source=chatgpt.com",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 192,
+      "pageNumber": 192,
+      "thumbnail": "/slides/slide-192.png",
+      "extractedText": "e services so positions mainframes as if they \nare necessary. However, it could be the mainframes still make sense for the network \ncritical backbone operations of a telco. Nevertheless, it proves that telcos still use \nmainframes for functions such as billing.\n\n191\nExamples of old industries successfully transformed\nAPPENDIX - PROBLEM\nHotels -> Airbnb\nRetail -> Amazon\nTV -> Netflix",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 193,
+      "pageNumber": 193,
+      "thumbnail": "/slides/slide-193.png",
+      "extractedText": "systems issues\nAPPENDIX - PROBLEM\nSo Telco's legacy OSS and BSS systems over time, and I should point out \nthat many of these systems can be 10, 20 or more years old. They get \ncrushed over time.\n\nhttps://www.telecomtv.com/content/digital-support-systems-summit/next-generation-os\ns-and-bss-solutions-50181/?utm_source=chatgpt.com",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 194,
+      "pageNumber": 194,
+      "thumbnail": "/slides/slide-194.png",
+      "extractedText": "ss Software 3.0\nBusiness Super Agent\nBusiness \nAgents\nBusiness \nAgents\nBusiness \nAgents\nBusiness \nAgents\nLLMs\nGather “Cursor”\nfor Business\nGather AI Browser\nfor Business\nCxO\nEmp\nBusiness Context & Memory\nBusiness Policy & Guardrail\nSelf-Learning & Coding\nObservability & Eval\nBusiness Antenna\nAGENTIC PROCESSES\n193\n\n194",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    },
+    {
+      "id": 195,
+      "pageNumber": 195,
+      "thumbnail": "/slides/slide-195.png",
+      "extractedText": "er\nUnit Economics\nChampion \nCustomer \nService & AI \nTelco BOSS\n100,000 Employes\n800 Middle Software Systems\nTelco Network Hardware\nTRADITIONAL TELCO\nAll telco customers \nunder one brand\nNetwork Layer\nCustomer Layer\nTelco Ops Layer\nGATHER\nLean human team\nSingle Vertical AI Telco Brain\nPartnered with Trad Telcos for Network\nMany personalized telcos \nfor different ICP\nNetwork Layer",
+      "status": "pending",
+      "recommendation": null,
+      "userDecision": null,
+      "userNotes": ""
+    }
+  ]
+}

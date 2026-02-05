@@ -1,0 +1,39 @@
+{
+  "name": "gather-faq-slides-review",
+  "version": "1.0.0",
+  "description": "A React + Node.js web application for reviewing and managing Gather's investor presentation slides and FAQs",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "server": "node server/index.js",
+    "client": "cd src && npx vite",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "extract:slides": "node server/scripts/extract-slides.js",
+    "extract:faqs": "node server/scripts/extract-faqs.js",
+    "extract:vision": "node server/scripts/parse-vision.js",
+    "extract:all": "npm run extract:faqs && npm run extract:vision && npm run extract:slides",
+    "build": "cd src && npx vite build"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.72.1",
+    "@upstash/redis": "^1.36.2",
+    "concurrently": "^8.2.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^4.18.2",
+    "pdf-parse": "^1.1.1",
+    "pdf2pic": "^3.1.1",
+    "sharp": "^0.33.2",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.1",
+    "autoprefixer": "^10.4.17",
+    "postcss": "^8.4.35",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.22.0",
+    "tailwindcss": "^3.4.1",
+    "vite": "^5.0.12"
+  }
+}
