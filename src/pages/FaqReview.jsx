@@ -11,8 +11,6 @@ function FaqReview() {
   const [newFaq, setNewFaq] = useState({ topic: '', question: '', answerPoints: '' })
   const [generatingAll, setGeneratingAll] = useState(false)
   const [scanningNotes, setScanningNotes] = useState(false)
-  const [showCallNotesModal, setShowCallNotesModal] = useState(false)
-  const [callNotesText, setCallNotesText] = useState('')
 
   useEffect(() => {
     fetchFaqs()
@@ -137,16 +135,11 @@ function FaqReview() {
   }
 
   const handleScanCallNotes = async () => {
-    if (!callNotesText.trim()) {
-      alert('Please paste your call notes first.')
-      return
-    }
     setScanningNotes(true)
     try {
       const res = await fetch('/api/faqs/analyze-call-notes', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ callNotes: callNotesText })
+        headers: { 'Content-Type': 'application/json' }
       })
       if (!res.ok) {
         const errData = await res.json()
@@ -154,11 +147,7 @@ function FaqReview() {
       }
 
       const data = await res.json()
-      alert(`${data.message}`)
-
-      // Clear and close modal
-      setCallNotesText('')
-      setShowCallNotesModal(false)
+      alert(data.message)
 
       // Refresh FAQs and stats
       fetchFaqs()
@@ -240,10 +229,11 @@ function FaqReview() {
         <div className="flex items-center gap-3">
           {/* Scan Call Notes Button */}
           <button
-            onClick={() => setShowCallNotesModal(true)}
-            className="px-4 py-2 bg-purple-600 text-white rounded-lg hover:bg-purple-700 transition-colors text-sm font-medium"
+            onClick={handleScanCallNotes}
+            disabled={scanningNotes}
+            className="px-4 py-2 bg-purple-600 text-white rounded-lg hover:bg-purple-700 transition-colors text-sm font-medium disabled:bg-purple-300"
           >
-            Scan Call Notes for New FAQs
+            {scanningNotes ? 'Scanning Google Drive...' : 'Scan Call Notes for New FAQs'}
           </button>
 
           {/* Generate All Suggestions Button */}
@@ -331,46 +321,6 @@ function FaqReview() {
               </button>
             </div>
           </form>
-        </div>
-      )}
-
-      {/* Call Notes Modal */}
-      {showCallNotesModal && (
-        <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50">
-          <div className="bg-white rounded-lg shadow-xl p-6 max-w-2xl w-full mx-4 max-h-[90vh] overflow-y-auto">
-            <h3 className="text-lg font-semibold text-gray-800 mb-4">Scan Call Notes for New FAQs</h3>
-            <p className="text-sm text-gray-600 mb-4">
-              Paste your investor call notes below. AI will analyze them to identify questions or topics
-              that are not already covered by existing FAQs.
-            </p>
-            <textarea
-              value={callNotesText}
-              onChange={(e) => setCallNotesText(e.target.value)}
-              placeholder="Paste your investor call notes here..."
-              rows={12}
-              className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500 font-mono text-sm"
-            />
-            <div className="flex justify-end gap-3 mt-4">
-              <button
-                type="button"
-                onClick={() => {
-                  setShowCallNotesModal(false)
-                  setCallNotesText('')
-                }}
-                className="px-4 py-2 text-gray-600 hover:text-gray-800"
-                disabled={scanningNotes}
-              >
-                Cancel
-              </button>
-              <button
-                onClick={handleScanCallNotes}
-                disabled={scanningNotes || !callNotesText.trim()}
-                className="px-4 py-2 bg-purple-600 text-white rounded-lg hover:bg-purple-700 transition-colors disabled:bg-purple-300"
-              >
-                {scanningNotes ? 'Analyzing...' : 'Analyze Call Notes'}
-              </button>
-            </div>
-          </div>
         </div>
       )}
 
