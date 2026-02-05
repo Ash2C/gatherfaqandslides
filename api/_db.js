@@ -1,14 +1,10 @@
-import { Redis } from '@upstash/redis';
+import { createClient } from '@supabase/supabase-js';
 
-// Initialize Redis client
-const redis = new Redis({
-  url: process.env.UPSTASH_REDIS_REST_URL,
-  token: process.env.UPSTASH_REDIS_REST_TOKEN,
-});
-
-// Keys
-const FAQS_KEY = 'gather:faqs';
-const SCANNED_KEY = 'gather:scanned-files';
+// Initialize Supabase client
+const supabase = createClient(
+  process.env.SUPABASE_URL,
+  process.env.SUPABASE_ANON_KEY
+);
 
 // Default data structure
 const defaultFaqData = {
@@ -17,21 +13,65 @@ const defaultFaqData = {
 };
 
 export async function getFaqs() {
-  const data = await redis.get(FAQS_KEY);
-  return data || defaultFaqData;
+  const { data, error } = await supabase
+    .from('app_data')
+    .select('data')
+    .eq('key', 'faqs')
+    .single();
+
+  if (error && error.code !== 'PGRST116') {
+    console.error('Error fetching FAQs:', error);
+  }
+
+  return data?.data || defaultFaqData;
 }
 
-export async function setFaqs(data) {
-  await redis.set(FAQS_KEY, data);
+export async function setFaqs(faqData) {
+  const { error } = await supabase
+    .from('app_data')
+    .upsert({
+      key: 'faqs',
+      data: faqData,
+      updated_at: new Date().toISOString()
+    }, {
+      onConflict: 'key'
+    });
+
+  if (error) {
+    console.error('Error saving FAQs:', error);
+    throw error;
+  }
 }
 
 export async function getScannedFiles() {
-  const data = await redis.get(SCANNED_KEY);
-  return data || { scannedFiles: [], lastScan: null };
+  const { data, error } = await supabase
+    .from('app_data')
+    .select('data')
+    .eq('key', 'scanned_files')
+    .single();
+
+  if (error && error.code !== 'PGRST116') {
+    console.error('Error fetching scanned files:', error);
+  }
+
+  return data?.data || { scannedFiles: [], lastScan: null };
 }
 
-export async function setScannedFiles(data) {
-  await redis.set(SCANNED_KEY, data);
+export async function setScannedFiles(scannedData) {
+  const { error } = await supabase
+    .from('app_data')
+    .upsert({
+      key: 'scanned_files',
+      data: scannedData,
+      updated_at: new Date().toISOString()
+    }, {
+      onConflict: 'key'
+    });
+
+  if (error) {
+    console.error('Error saving scanned files:', error);
+    throw error;
+  }
 }
 
-export { redis };
+export { supabase };

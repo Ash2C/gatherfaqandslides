@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.72.1",
-    "@upstash/redis": "^1.36.2",
+    "@supabase/supabase-js": "^2.95.1",
     "concurrently": "^8.2.2",
     "cors": "^2.8.5",
     "dotenv": "^17.2.3",
