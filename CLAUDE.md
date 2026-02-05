@@ -1,0 +1,1 @@
+When using Puppeteer, always launch with --no-sandbox, --disable-setuid-sandbox, --disable-dev-shm-usage, --disable-gpu, --disable-extensions, --no-first-run, headless true. Block images/stylesheets/fonts/media requests by default. Use networkidle2 not networkidle0. Reuse browser instances.
